@@ -1,5 +1,5 @@
 {
-  "last_checked_at": "2026-11-29T02:29:40.204401+00:00",
+  "last_checked_at": "2026-11-29T10:55:14.219395+00:00",
   "seen_ids": [
     "d4d9ad67cd3790a0",
     "0fb080a967a378a1",
@@ -21,7 +21,7 @@
     "efbffb22f1474ef5",
     "02802aa49caec196",
     "05ae918f6495bf4f",
-    "0344353d2307897e",
+    "ee868b0bd1480219",
     "055c204dedd8f01b",
     "1e5286599e6355a4",
     "f54f3cd627e36ec3",
@@ -34,8 +34,7 @@
     "750c28c4150d7faa",
     "0cbc47e98e206cda",
     "b99ff3a891cc4c25",
-    "00bdb46345363977",
-    "ee868b0bd1480219"
+    "00bdb46345363977"
   ],
   "products": {
     "d4d9ad67cd3790a0": {
@@ -178,12 +177,12 @@
       "price": "AU$12,270",
       "url": "https://www.hermes.com/au/en/product/plume-mini-bag-H048263CK3Q/"
     },
-    "0344353d2307897e": {
-      "product_id": "0344353d2307897e",
-      "name": "Herbag Zip 31 bag",
+    "ee868b0bd1480219": {
+      "product_id": "ee868b0bd1480219",
+      "name": "Medor bag",
       "color": "",
-      "price": "AU$5,395",
-      "url": "https://www.hermes.com/au/en/product/herbag-zip-31-bag-H079091CKCA/"
+      "price": "AU$18,015",
+      "url": "https://www.hermes.com/au/en/product/medor-bag-H085055CKAJ/"
     },
     "055c204dedd8f01b": {
       "product_id": "055c204dedd8f01b",
@@ -275,13 +274,6 @@
       "color": "",
       "price": "AU$15,805",
       "url": "https://www.hermes.com/au/en/product/roulis-mini-bag-H071205CK89/"
-    },
-    "ee868b0bd1480219": {
-      "product_id": "ee868b0bd1480219",
-      "name": "Medor bag",
-      "color": "",
-      "price": "AU$18,015",
-      "url": "https://www.hermes.com/au/en/product/medor-bag-H085055CKAJ/"
     }
   }
 }
