@@ -1,5 +1,5 @@
 {
-  "last_checked_at": "2026-11-29T19:02:54.294523+00:00",
+  "last_checked_at": "2026-11-30T01:16:09.902024+00:00",
   "seen_ids": [
     "d4d9ad67cd3790a0",
     "0fb080a967a378a1",
@@ -22,7 +22,6 @@
     "02802aa49caec196",
     "05ae918f6495bf4f",
     "4938921876b5193c",
-    "ee868b0bd1480219",
     "055c204dedd8f01b",
     "1e5286599e6355a4",
     "f54f3cd627e36ec3",
@@ -35,6 +34,7 @@
     "750c28c4150d7faa",
     "0cbc47e98e206cda",
     "b99ff3a891cc4c25",
+    "f86eb929784c7dae",
     "00bdb46345363977"
   ],
   "products": {
@@ -185,13 +185,6 @@
       "price": "AU$17,020",
       "url": "https://www.hermes.com/au/en/product/2424-21-bag-H082153CKBT/"
     },
-    "ee868b0bd1480219": {
-      "product_id": "ee868b0bd1480219",
-      "name": "Medor bag",
-      "color": "",
-      "price": "AU$18,015",
-      "url": "https://www.hermes.com/au/en/product/medor-bag-H085055CKAJ/"
-    },
     "055c204dedd8f01b": {
       "product_id": "055c204dedd8f01b",
       "name": "Hermès Videpoches bag",
@@ -275,6 +268,13 @@
       "color": "",
       "price": "AU$5,940",
       "url": "https://www.hermes.com/au/en/product/hermes-videpoches-bag-H084283CKAI/"
+    },
+    "f86eb929784c7dae": {
+      "product_id": "f86eb929784c7dae",
+      "name": "Lindy II mini bag",
+      "color": "",
+      "price": "AU$13,815",
+      "url": "https://www.hermes.com/au/en/product/lindy-ii-mini-bag-H085956CC18/"
     },
     "00bdb46345363977": {
       "product_id": "00bdb46345363977",
