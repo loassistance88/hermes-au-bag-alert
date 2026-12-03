@@ -1,5 +1,5 @@
 {
-  "last_checked_at": "2026-12-02T10:38:31.538792+00:00",
+  "last_checked_at": "2026-12-03T12:53:19.604227+00:00",
   "seen_ids": [
     "638a0c5147027a23",
     "50accf30ac2d31fb",
@@ -28,19 +28,19 @@
     "0f6d903cbe778232",
     "4b20edcf4e28929d",
     "c8cf7714321140b1",
+    "4938921876b5193c",
     "4328a9cd67a1b5e1",
     "e722223a9a2772bc",
     "f8900620d57df623",
     "51c5c910e99aaaff",
-    "9f29bbff6a2f5530",
-    "e939492e17e9ccd1",
+    "001ff34204095146",
+    "93675ed09b04409e",
     "f753743d8fc48de4",
     "055c204dedd8f01b",
     "1e5286599e6355a4",
     "f54f3cd627e36ec3",
     "e3514e5b4f5f2ced",
-    "1aeea02d2e365f32",
-    "7e526ea69f596b32"
+    "1aeea02d2e365f32"
   ],
   "products": {
     "638a0c5147027a23": {
@@ -232,6 +232,13 @@
       "price": "AU$8,510",
       "url": "https://www.hermes.com/au/en/product/p-tit-arcon-toile-and-cuir-bag-H086394CKAA/"
     },
+    "4938921876b5193c": {
+      "product_id": "4938921876b5193c",
+      "name": "24/24 - 21 bag",
+      "color": "",
+      "price": "AU$17,020",
+      "url": "https://www.hermes.com/au/en/product/2424-21-bag-H082153CKBT/"
+    },
     "4328a9cd67a1b5e1": {
       "product_id": "4328a9cd67a1b5e1",
       "name": "Medor bag",
@@ -260,19 +267,19 @@
       "price": "AU$15,495",
       "url": "https://www.hermes.com/au/en/product/seau-mousqueton-bag-H085751CKAA/"
     },
-    "9f29bbff6a2f5530": {
-      "product_id": "9f29bbff6a2f5530",
-      "name": "Picotin Lock 22 bag",
+    "001ff34204095146": {
+      "product_id": "001ff34204095146",
+      "name": "Bel-Il bag",
       "color": "",
-      "price": "AU$6,520",
-      "url": "https://www.hermes.com/au/en/product/picotin-lock-22-bag-H060991CP2D/"
+      "price": "AU$8,070",
+      "url": "https://www.hermes.com/au/en/product/bel-il-bag-H088537CKAB/"
     },
-    "e939492e17e9ccd1": {
-      "product_id": "e939492e17e9ccd1",
-      "name": "24/24 - 21 bag",
+    "93675ed09b04409e": {
+      "product_id": "93675ed09b04409e",
+      "name": "Evelyne III 29 bag",
       "color": "",
-      "price": "AU$17,020",
-      "url": "https://www.hermes.com/au/en/product/2424-21-bag-H082141CKAC/"
+      "price": "AU$6,745",
+      "url": "https://www.hermes.com/au/en/product/evelyne-iii-29-bag-H056277CP85/"
     },
     "f753743d8fc48de4": {
       "product_id": "f753743d8fc48de4",
@@ -315,13 +322,6 @@
       "color": "",
       "price": "AU$14,590",
       "url": "https://www.hermes.com/au/en/product/neo-garden-voyage-41-bredies-bag-H087934CKAB/"
-    },
-    "7e526ea69f596b32": {
-      "product_id": "7e526ea69f596b32",
-      "name": "Evelyne III 29 bag",
-      "color": "",
-      "price": "AU$6,965",
-      "url": "https://www.hermes.com/au/en/product/evelyne-iii-29-bag-H085942CCAC/"
     }
   }
 }
