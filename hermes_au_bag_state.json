@@ -1,5 +1,5 @@
 {
-  "last_checked_at": "2026-12-04T17:06:00.413440+00:00",
+  "last_checked_at": "2026-12-04T23:52:46.555087+00:00",
   "seen_ids": [
     "50accf30ac2d31fb",
     "a3212d9265da7288",
@@ -40,7 +40,7 @@
     "247fa85d11c4c74b",
     "a51b6eb39b130cd6",
     "3ffb5d464c208bf2",
-    "d6e6abb91a33cde3"
+    "adc9970b4ba7dd66"
   ],
   "products": {
     "50accf30ac2d31fb": {
@@ -316,12 +316,12 @@
       "price": "AU$15,140",
       "url": "https://www.hermes.com/au/en/product/jypsiere-mini-bag-H088004CC7U/"
     },
-    "d6e6abb91a33cde3": {
-      "product_id": "d6e6abb91a33cde3",
-      "name": "Evelyne 16 Amazone bag",
+    "adc9970b4ba7dd66": {
+      "product_id": "adc9970b4ba7dd66",
+      "name": "Evelyne 16 Sellier bag",
       "color": "",
-      "price": "AU$3,870",
-      "url": "https://www.hermes.com/au/en/product/evelyne-16-amazone-bag-H085945CKAD/"
+      "price": "AU$6,080",
+      "url": "https://www.hermes.com/au/en/product/evelyne-16-sellier-bag-H087080CK89/"
     }
   }
 }
