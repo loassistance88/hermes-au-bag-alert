@@ -1,5 +1,5 @@
 {
-  "last_checked_at": "2026-12-04T08:14:25.000083+00:00",
+  "last_checked_at": "2026-12-04T17:06:00.413440+00:00",
   "seen_ids": [
     "50accf30ac2d31fb",
     "a3212d9265da7288",
@@ -29,18 +29,18 @@
     "e722223a9a2772bc",
     "51c5c910e99aaaff",
     "001ff34204095146",
-    "a4cf50c78192650f",
     "93675ed09b04409e",
     "f753743d8fc48de4",
     "055c204dedd8f01b",
-    "90479d86ee89da33",
     "f54f3cd627e36ec3",
     "e3514e5b4f5f2ced",
     "1aeea02d2e365f32",
     "7e526ea69f596b32",
     "40fcbac9f9d46fe7",
     "247fa85d11c4c74b",
-    "a51b6eb39b130cd6"
+    "a51b6eb39b130cd6",
+    "3ffb5d464c208bf2",
+    "d6e6abb91a33cde3"
   ],
   "products": {
     "50accf30ac2d31fb": {
@@ -239,13 +239,6 @@
       "price": "AU$8,070",
       "url": "https://www.hermes.com/au/en/product/bel-il-bag-H088537CKAB/"
     },
-    "a4cf50c78192650f": {
-      "product_id": "a4cf50c78192650f",
-      "name": "Herbag Zip 31 bag",
-      "color": "",
-      "price": "AU$5,640",
-      "url": "https://www.hermes.com/au/en/product/herbag-zip-31-bag-H072069CKBK/"
-    },
     "93675ed09b04409e": {
       "product_id": "93675ed09b04409e",
       "name": "Evelyne III 29 bag",
@@ -266,13 +259,6 @@
       "color": "",
       "price": "AU$5,535",
       "url": "https://www.hermes.com/au/en/product/hermes-videpoches-bag-H087987CK18/"
-    },
-    "90479d86ee89da33": {
-      "product_id": "90479d86ee89da33",
-      "name": "Lindy II mini bag",
-      "color": "",
-      "price": "AU$16,690",
-      "url": "https://www.hermes.com/au/en/product/lindy-ii-mini-bag-H085955CKAD/"
     },
     "f54f3cd627e36ec3": {
       "product_id": "f54f3cd627e36ec3",
@@ -322,6 +308,20 @@
       "color": "",
       "price": "AU$17,460",
       "url": "https://www.hermes.com/au/en/product/faubourg-express-bag-H086409CK89/"
+    },
+    "3ffb5d464c208bf2": {
+      "product_id": "3ffb5d464c208bf2",
+      "name": "Jypsiere mini bag",
+      "color": "",
+      "price": "AU$15,140",
+      "url": "https://www.hermes.com/au/en/product/jypsiere-mini-bag-H088004CC7U/"
+    },
+    "d6e6abb91a33cde3": {
+      "product_id": "d6e6abb91a33cde3",
+      "name": "Evelyne 16 Amazone bag",
+      "color": "",
+      "price": "AU$3,870",
+      "url": "https://www.hermes.com/au/en/product/evelyne-16-amazone-bag-H085945CKAD/"
     }
   }
 }
