@@ -1,5 +1,5 @@
 {
-  "last_checked_at": "2026-12-05T05:54:59.945456+00:00",
+  "last_checked_at": "2026-12-05T15:20:44.081904+00:00",
   "seen_ids": [
     "50accf30ac2d31fb",
     "bab153afe9971f55",
@@ -18,7 +18,6 @@
     "0c5b5e17a6de0714",
     "a87b64a78aa48006",
     "efbffb22f1474ef5",
-    "0f6d903cbe778232",
     "4b20edcf4e28929d",
     "c8cf7714321140b1",
     "4328a9cd67a1b5e1",
@@ -40,7 +39,8 @@
     "3ffb5d464c208bf2",
     "adc9970b4ba7dd66",
     "da64c17243551bad",
-    "8221654766d75cf2"
+    "8221654766d75cf2",
+    "b99ff3a891cc4c25"
   ],
   "products": {
     "50accf30ac2d31fb": {
@@ -161,13 +161,6 @@
       "color": "",
       "price": "AU$9,285",
       "url": "https://www.hermes.com/au/en/product/arcon-slim-bag-H087032CPAB/"
-    },
-    "0f6d903cbe778232": {
-      "product_id": "0f6d903cbe778232",
-      "name": "Lindy 26 bag",
-      "color": "",
-      "price": "AU$17,130",
-      "url": "https://www.hermes.com/au/en/product/lindy-26-bag-H060950CK55/"
     },
     "4b20edcf4e28929d": {
       "product_id": "4b20edcf4e28929d",
@@ -322,6 +315,13 @@
       "color": "",
       "price": "AU$8,955",
       "url": "https://www.hermes.com/au/en/product/neo-double-sens-35-bicolor-bag-H086707CAAF/"
+    },
+    "b99ff3a891cc4c25": {
+      "product_id": "b99ff3a891cc4c25",
+      "name": "Hermès Videpoches bag",
+      "color": "",
+      "price": "AU$5,940",
+      "url": "https://www.hermes.com/au/en/product/hermes-videpoches-bag-H084283CKAI/"
     }
   }
 }
