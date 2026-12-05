@@ -1,8 +1,7 @@
 {
-  "last_checked_at": "2026-12-04T23:52:46.555087+00:00",
+  "last_checked_at": "2026-12-05T05:54:59.945456+00:00",
   "seen_ids": [
     "50accf30ac2d31fb",
-    "a3212d9265da7288",
     "bab153afe9971f55",
     "750c28c4150d7faa",
     "0ecc83d54d57f0a9",
@@ -12,7 +11,6 @@
     "64ebf936699d2e7d",
     "65c21c1a4e0ca569",
     "22ade1175c422fea",
-    "1dd12c90c2084d85",
     "ecfe6985376a8add",
     "4a59d2da081a4099",
     "f8e8b3ea7535fcf8",
@@ -40,7 +38,9 @@
     "247fa85d11c4c74b",
     "a51b6eb39b130cd6",
     "3ffb5d464c208bf2",
-    "adc9970b4ba7dd66"
+    "adc9970b4ba7dd66",
+    "da64c17243551bad",
+    "8221654766d75cf2"
   ],
   "products": {
     "50accf30ac2d31fb": {
@@ -49,13 +49,6 @@
       "color": "",
       "price": "AU$10,830",
       "url": "https://www.hermes.com/au/en/product/double-longe-bag-H087953CKAG/"
-    },
-    "a3212d9265da7288": {
-      "product_id": "a3212d9265da7288",
-      "name": "24/24 - 21 bag",
-      "color": "",
-      "price": "AU$17,020",
-      "url": "https://www.hermes.com/au/en/product/2424-21-bag-H082153CKAI/"
     },
     "bab153afe9971f55": {
       "product_id": "bab153afe9971f55",
@@ -119,13 +112,6 @@
       "color": "",
       "price": "AU$13,040",
       "url": "https://www.hermes.com/au/en/product/hermes-della-cavalleria-elan-bag-H084658CK18/"
-    },
-    "1dd12c90c2084d85": {
-      "product_id": "1dd12c90c2084d85",
-      "name": "Plume mini bag",
-      "color": "",
-      "price": "AU$12,270",
-      "url": "https://www.hermes.com/au/en/product/plume-mini-bag-H048263CKI8/"
     },
     "ecfe6985376a8add": {
       "product_id": "ecfe6985376a8add",
@@ -322,6 +308,20 @@
       "color": "",
       "price": "AU$6,080",
       "url": "https://www.hermes.com/au/en/product/evelyne-16-sellier-bag-H087080CK89/"
+    },
+    "da64c17243551bad": {
+      "product_id": "da64c17243551bad",
+      "name": "Evelyne 16 Sellier bag",
+      "color": "",
+      "price": "AU$6,080",
+      "url": "https://www.hermes.com/au/en/product/evelyne-16-sellier-bag-H087080CC37/"
+    },
+    "8221654766d75cf2": {
+      "product_id": "8221654766d75cf2",
+      "name": "Neo Double Sens 35 bicolor bag",
+      "color": "",
+      "price": "AU$8,955",
+      "url": "https://www.hermes.com/au/en/product/neo-double-sens-35-bicolor-bag-H086707CAAF/"
     }
   }
 }
