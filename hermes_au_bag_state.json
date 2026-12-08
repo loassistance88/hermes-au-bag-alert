@@ -1,5 +1,5 @@
 {
-  "last_checked_at": "2026-12-08T00:44:23.377095+00:00",
+  "last_checked_at": "2026-12-08T11:20:24.193729+00:00",
   "seen_ids": [
     "3ffb5d464c208bf2",
     "247fa85d11c4c74b",
@@ -39,8 +39,8 @@
     "05ae918f6495bf4f",
     "0f6d903cbe778232",
     "4b20edcf4e28929d",
-    "e722223a9a2772bc",
-    "51c5c910e99aaaff"
+    "f637ec6413556ad4",
+    "e722223a9a2772bc"
   ],
   "products": {
     "3ffb5d464c208bf2": {
@@ -309,19 +309,19 @@
       "price": "AU$5,040",
       "url": "https://www.hermes.com/au/en/product/garden-party-30-bag-H069573CKDO/"
     },
+    "f637ec6413556ad4": {
+      "product_id": "f637ec6413556ad4",
+      "name": "Herbag Zip 31 bag",
+      "color": "",
+      "price": "AU$5,395",
+      "url": "https://www.hermes.com/au/en/product/herbag-zip-31-bag-H079091CKAG/"
+    },
     "e722223a9a2772bc": {
       "product_id": "e722223a9a2772bc",
       "name": "Picotin Lock 18 pocket bag",
       "color": "",
       "price": "AU$7,405",
       "url": "https://www.hermes.com/au/en/product/picotin-lock-18-pocket-bag-H083189CKBM/"
-    },
-    "51c5c910e99aaaff": {
-      "product_id": "51c5c910e99aaaff",
-      "name": "Seau Mousqueton bag",
-      "color": "",
-      "price": "AU$15,495",
-      "url": "https://www.hermes.com/au/en/product/seau-mousqueton-bag-H085751CKAA/"
     }
   }
 }
