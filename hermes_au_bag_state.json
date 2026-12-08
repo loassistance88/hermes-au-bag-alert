@@ -1,82 +1,96 @@
 {
-  "last_checked_at": "2026-12-07T11:29:42.323254+00:00",
+  "last_checked_at": "2026-12-08T00:44:23.377095+00:00",
   "seen_ids": [
-    "50accf30ac2d31fb",
-    "bab153afe9971f55",
-    "750c28c4150d7faa",
-    "05ae918f6495bf4f",
-    "0ecc83d54d57f0a9",
+    "3ffb5d464c208bf2",
+    "247fa85d11c4c74b",
+    "4328a9cd67a1b5e1",
+    "82d27d6c6bc39bff",
+    "a51b6eb39b130cd6",
+    "001ff34204095146",
+    "e3514e5b4f5f2ced",
     "d4d9ad67cd3790a0",
+    "64ebf936699d2e7d",
     "0fb080a967a378a1",
     "728f91fdda29837b",
-    "64ebf936699d2e7d",
-    "65c21c1a4e0ca569",
-    "22ade1175c422fea",
+    "ecfe6985376a8add",
+    "0c5b5e17a6de0714",
+    "718dfa192a6b49af",
+    "02802aa49caec196",
+    "a87b64a78aa48006",
+    "c8cf7714321140b1",
+    "efbffb22f1474ef5",
+    "f8e8b3ea7535fcf8",
+    "f753743d8fc48de4",
+    "33b8e0012f74f716",
+    "11fe56139520bc18",
+    "da64c17243551bad",
+    "50accf30ac2d31fb",
+    "bab153afe9971f55",
+    "d0d388f433f0a191",
+    "4a59d2da081a4099",
+    "0ecc83d54d57f0a9",
+    "750c28c4150d7faa",
+    "2ee1b95b72a6e92e",
+    "8d3a33005b47bbfe",
     "89bc19914974f9d0",
     "c267714efa0b533c",
-    "ecfe6985376a8add",
-    "4a59d2da081a4099",
-    "f8e8b3ea7535fcf8",
-    "718dfa192a6b49af",
-    "0c5b5e17a6de0714",
-    "a87b64a78aa48006",
-    "efbffb22f1474ef5",
-    "02802aa49caec196",
+    "65c21c1a4e0ca569",
+    "22ade1175c422fea",
+    "05ae918f6495bf4f",
     "0f6d903cbe778232",
     "4b20edcf4e28929d",
-    "c8cf7714321140b1",
-    "4328a9cd67a1b5e1",
-    "8d3a33005b47bbfe",
-    "d0d388f433f0a191",
     "e722223a9a2772bc",
-    "51c5c910e99aaaff",
-    "001ff34204095146",
-    "f753743d8fc48de4",
-    "055c204dedd8f01b",
-    "f54f3cd627e36ec3",
-    "e3514e5b4f5f2ced",
-    "1aeea02d2e365f32",
-    "40fcbac9f9d46fe7",
-    "247fa85d11c4c74b",
-    "a51b6eb39b130cd6",
-    "3ffb5d464c208bf2",
-    "e49cb5637448929b"
+    "51c5c910e99aaaff"
   ],
   "products": {
-    "50accf30ac2d31fb": {
-      "product_id": "50accf30ac2d31fb",
-      "name": "Double Longe bag",
+    "3ffb5d464c208bf2": {
+      "product_id": "3ffb5d464c208bf2",
+      "name": "Jypsiere mini bag",
       "color": "",
-      "price": "AU$10,830",
-      "url": "https://www.hermes.com/au/en/product/double-longe-bag-H087953CKAG/"
+      "price": "AU$15,140",
+      "url": "https://www.hermes.com/au/en/product/jypsiere-mini-bag-H088004CC7U/"
     },
-    "bab153afe9971f55": {
-      "product_id": "bab153afe9971f55",
-      "name": "Plume 28 bag",
+    "247fa85d11c4c74b": {
+      "product_id": "247fa85d11c4c74b",
+      "name": "Herbag Zip 31 laque bag",
+      "color": "",
+      "price": "AU$5,970",
+      "url": "https://www.hermes.com/au/en/product/herbag-zip-31-laque-bag-H084267CCAH/"
+    },
+    "4328a9cd67a1b5e1": {
+      "product_id": "4328a9cd67a1b5e1",
+      "name": "Medor bag",
+      "color": "",
+      "price": "AU$18,015",
+      "url": "https://www.hermes.com/au/en/product/medor-bag-H085055CKAA/"
+    },
+    "82d27d6c6bc39bff": {
+      "product_id": "82d27d6c6bc39bff",
+      "name": "24/24 - 29 bag",
+      "color": "",
+      "price": "AU$18,565",
+      "url": "https://www.hermes.com/au/en/product/2424-29-bag-H075240CKAE/"
+    },
+    "a51b6eb39b130cd6": {
+      "product_id": "a51b6eb39b130cd6",
+      "name": "Faubourg Express bag",
       "color": "",
       "price": "AU$17,460",
-      "url": "https://www.hermes.com/au/en/product/plume-28-bag-H087095CK37/"
+      "url": "https://www.hermes.com/au/en/product/faubourg-express-bag-H086409CK89/"
     },
-    "750c28c4150d7faa": {
-      "product_id": "750c28c4150d7faa",
-      "name": "In-the-Loop plush belt bag",
+    "001ff34204095146": {
+      "product_id": "001ff34204095146",
+      "name": "Bel-Il bag",
       "color": "",
-      "price": "AU$12,710",
-      "url": "https://www.hermes.com/au/en/product/in-the-loop-plush-belt-bag-H084987CKAB/"
+      "price": "AU$8,070",
+      "url": "https://www.hermes.com/au/en/product/bel-il-bag-H088537CKAB/"
     },
-    "05ae918f6495bf4f": {
-      "product_id": "05ae918f6495bf4f",
-      "name": "Plume mini bag",
+    "e3514e5b4f5f2ced": {
+      "product_id": "e3514e5b4f5f2ced",
+      "name": "Lassoie Hermès bag",
       "color": "",
-      "price": "AU$12,270",
-      "url": "https://www.hermes.com/au/en/product/plume-mini-bag-H048263CK3Q/"
-    },
-    "0ecc83d54d57f0a9": {
-      "product_id": "0ecc83d54d57f0a9",
-      "name": "Double Longe bag",
-      "color": "",
-      "price": "AU$10,830",
-      "url": "https://www.hermes.com/au/en/product/double-longe-bag-H087953CKAF/"
+      "price": "AU$7,185",
+      "url": "https://www.hermes.com/au/en/product/lassoie-hermes-bag-H087076CKAE/"
     },
     "d4d9ad67cd3790a0": {
       "product_id": "d4d9ad67cd3790a0",
@@ -84,6 +98,13 @@
       "color": "",
       "price": "AU$20,115",
       "url": "https://www.hermes.com/au/en/product/neo-medor-clutch-H085741CK89/"
+    },
+    "64ebf936699d2e7d": {
+      "product_id": "64ebf936699d2e7d",
+      "name": "Le Petit Sac bag",
+      "color": "",
+      "price": "AU$13,485",
+      "url": "https://www.hermes.com/au/en/product/le-petit-sac-bag-H087968CC89/"
     },
     "0fb080a967a378a1": {
       "product_id": "0fb080a967a378a1",
@@ -99,26 +120,145 @@
       "price": "AU$20,665",
       "url": "https://www.hermes.com/au/en/product/mini-medor-bag-H085124CKAA/"
     },
-    "64ebf936699d2e7d": {
-      "product_id": "64ebf936699d2e7d",
-      "name": "Le Petit Sac bag",
+    "ecfe6985376a8add": {
+      "product_id": "ecfe6985376a8add",
+      "name": "Bel-Il bag",
       "color": "",
-      "price": "AU$13,485",
-      "url": "https://www.hermes.com/au/en/product/le-petit-sac-bag-H087968CC89/"
+      "price": "AU$8,070",
+      "url": "https://www.hermes.com/au/en/product/bel-il-bag-H088537CKAA/"
     },
-    "65c21c1a4e0ca569": {
-      "product_id": "65c21c1a4e0ca569",
-      "name": "Bridon bag",
+    "0c5b5e17a6de0714": {
+      "product_id": "0c5b5e17a6de0714",
+      "name": "Roulis mini bag",
       "color": "",
-      "price": "AU$21,220",
-      "url": "https://www.hermes.com/au/en/product/bridon-bag-H087972CKAB/"
+      "price": "AU$15,360",
+      "url": "https://www.hermes.com/au/en/product/roulis-mini-bag-H070510CP37/"
     },
-    "22ade1175c422fea": {
-      "product_id": "22ade1175c422fea",
-      "name": "Hermès Della Cavalleria Elan bag",
+    "718dfa192a6b49af": {
+      "product_id": "718dfa192a6b49af",
+      "name": "Jige Elan 29 clutch",
       "color": "",
-      "price": "AU$13,040",
-      "url": "https://www.hermes.com/au/en/product/hermes-della-cavalleria-elan-bag-H084658CK18/"
+      "price": "AU$8,070",
+      "url": "https://www.hermes.com/au/en/product/jige-elan-29-clutch-H048490CA37/"
+    },
+    "02802aa49caec196": {
+      "product_id": "02802aa49caec196",
+      "name": "Evelyne III 29 bag",
+      "color": "",
+      "price": "AU$6,745",
+      "url": "https://www.hermes.com/au/en/product/evelyne-iii-29-bag-H056277CK37/"
+    },
+    "a87b64a78aa48006": {
+      "product_id": "a87b64a78aa48006",
+      "name": "Petit Tour 34 bag",
+      "color": "",
+      "price": "AU$22,100",
+      "url": "https://www.hermes.com/au/en/product/petit-tour-34-bag-H087025CC34/"
+    },
+    "c8cf7714321140b1": {
+      "product_id": "c8cf7714321140b1",
+      "name": "P'tit Arcon Toile & Cuir bag",
+      "color": "",
+      "price": "AU$8,510",
+      "url": "https://www.hermes.com/au/en/product/p-tit-arcon-toile-and-cuir-bag-H086394CKAA/"
+    },
+    "efbffb22f1474ef5": {
+      "product_id": "efbffb22f1474ef5",
+      "name": "Arcon slim bag",
+      "color": "",
+      "price": "AU$9,285",
+      "url": "https://www.hermes.com/au/en/product/arcon-slim-bag-H087032CPAB/"
+    },
+    "f8e8b3ea7535fcf8": {
+      "product_id": "f8e8b3ea7535fcf8",
+      "name": "Hermès Geta slim bag",
+      "color": "",
+      "price": "AU$11,715",
+      "url": "https://www.hermes.com/au/en/product/hermes-geta-slim-bag-H086918CCAA/"
+    },
+    "f753743d8fc48de4": {
+      "product_id": "f753743d8fc48de4",
+      "name": "Mallette bag",
+      "color": "",
+      "price": "AU$15,695",
+      "url": "https://www.hermes.com/au/en/product/mallette-bag-H087970CT37/"
+    },
+    "33b8e0012f74f716": {
+      "product_id": "33b8e0012f74f716",
+      "name": "Hermès In-the-Loop 18 bag",
+      "color": "",
+      "price": "AU$8,400",
+      "url": "https://www.hermes.com/au/en/product/hermes-in-the-loop-18-bag-H084274CCAB/"
+    },
+    "11fe56139520bc18": {
+      "product_id": "11fe56139520bc18",
+      "name": "Steeple 28 bag",
+      "color": "",
+      "price": "AU$9,175",
+      "url": "https://www.hermes.com/au/en/product/steeple-28-bag-H083610CKAA/"
+    },
+    "da64c17243551bad": {
+      "product_id": "da64c17243551bad",
+      "name": "Evelyne 16 Sellier bag",
+      "color": "",
+      "price": "AU$6,080",
+      "url": "https://www.hermes.com/au/en/product/evelyne-16-sellier-bag-H087080CC37/"
+    },
+    "50accf30ac2d31fb": {
+      "product_id": "50accf30ac2d31fb",
+      "name": "Double Longe bag",
+      "color": "",
+      "price": "AU$10,830",
+      "url": "https://www.hermes.com/au/en/product/double-longe-bag-H087953CKAG/"
+    },
+    "bab153afe9971f55": {
+      "product_id": "bab153afe9971f55",
+      "name": "Plume 28 bag",
+      "color": "",
+      "price": "AU$17,460",
+      "url": "https://www.hermes.com/au/en/product/plume-28-bag-H087095CK37/"
+    },
+    "d0d388f433f0a191": {
+      "product_id": "d0d388f433f0a191",
+      "name": "24/24 - 21 bag",
+      "color": "",
+      "price": "AU$20,225",
+      "url": "https://www.hermes.com/au/en/product/2424-21-bag-H085849CCAB/"
+    },
+    "4a59d2da081a4099": {
+      "product_id": "4a59d2da081a4099",
+      "name": "Herbag Zip 31 bag",
+      "color": "",
+      "price": "AU$5,395",
+      "url": "https://www.hermes.com/au/en/product/herbag-zip-31-bag-H078971CKCV/"
+    },
+    "0ecc83d54d57f0a9": {
+      "product_id": "0ecc83d54d57f0a9",
+      "name": "Double Longe bag",
+      "color": "",
+      "price": "AU$10,830",
+      "url": "https://www.hermes.com/au/en/product/double-longe-bag-H087953CKAF/"
+    },
+    "750c28c4150d7faa": {
+      "product_id": "750c28c4150d7faa",
+      "name": "In-the-Loop plush belt bag",
+      "color": "",
+      "price": "AU$12,710",
+      "url": "https://www.hermes.com/au/en/product/in-the-loop-plush-belt-bag-H084987CKAB/"
+    },
+    "2ee1b95b72a6e92e": {
+      "product_id": "2ee1b95b72a6e92e",
+      "name": "Hermès In-the-Loop 18 bag",
+      "color": "",
+      "price": "AU$8,400",
+      "url": "https://www.hermes.com/au/en/product/hermes-in-the-loop-18-bag-H084274CCAA/"
+    },
+    "8d3a33005b47bbfe": {
+      "product_id": "8d3a33005b47bbfe",
+      "name": "Jypsiere mini bag",
+      "color": "",
+      "price": "AU$15,140",
+      "url": "https://www.hermes.com/au/en/product/jypsiere-mini-bag-H088004CC18/"
     },
     "89bc19914974f9d0": {
       "product_id": "89bc19914974f9d0",
@@ -134,61 +274,26 @@
       "price": "AU$12,270",
       "url": "https://www.hermes.com/au/en/product/plume-mini-bag-H048263CK18/"
     },
-    "ecfe6985376a8add": {
-      "product_id": "ecfe6985376a8add",
-      "name": "Bel-Il bag",
+    "65c21c1a4e0ca569": {
+      "product_id": "65c21c1a4e0ca569",
+      "name": "Bridon bag",
       "color": "",
-      "price": "AU$8,070",
-      "url": "https://www.hermes.com/au/en/product/bel-il-bag-H088537CKAA/"
+      "price": "AU$21,220",
+      "url": "https://www.hermes.com/au/en/product/bridon-bag-H087972CKAB/"
     },
-    "4a59d2da081a4099": {
-      "product_id": "4a59d2da081a4099",
-      "name": "Herbag Zip 31 bag",
+    "22ade1175c422fea": {
+      "product_id": "22ade1175c422fea",
+      "name": "Hermès Della Cavalleria Elan bag",
       "color": "",
-      "price": "AU$5,395",
-      "url": "https://www.hermes.com/au/en/product/herbag-zip-31-bag-H078971CKCV/"
+      "price": "AU$13,040",
+      "url": "https://www.hermes.com/au/en/product/hermes-della-cavalleria-elan-bag-H084658CK18/"
     },
-    "f8e8b3ea7535fcf8": {
-      "product_id": "f8e8b3ea7535fcf8",
-      "name": "Hermès Geta slim bag",
+    "05ae918f6495bf4f": {
+      "product_id": "05ae918f6495bf4f",
+      "name": "Plume mini bag",
       "color": "",
-      "price": "AU$11,715",
-      "url": "https://www.hermes.com/au/en/product/hermes-geta-slim-bag-H086918CCAA/"
-    },
-    "718dfa192a6b49af": {
-      "product_id": "718dfa192a6b49af",
-      "name": "Jige Elan 29 clutch",
-      "color": "",
-      "price": "AU$8,070",
-      "url": "https://www.hermes.com/au/en/product/jige-elan-29-clutch-H048490CA37/"
-    },
-    "0c5b5e17a6de0714": {
-      "product_id": "0c5b5e17a6de0714",
-      "name": "Roulis mini bag",
-      "color": "",
-      "price": "AU$15,360",
-      "url": "https://www.hermes.com/au/en/product/roulis-mini-bag-H070510CP37/"
-    },
-    "a87b64a78aa48006": {
-      "product_id": "a87b64a78aa48006",
-      "name": "Petit Tour 34 bag",
-      "color": "",
-      "price": "AU$22,100",
-      "url": "https://www.hermes.com/au/en/product/petit-tour-34-bag-H087025CC34/"
-    },
-    "efbffb22f1474ef5": {
-      "product_id": "efbffb22f1474ef5",
-      "name": "Arcon slim bag",
-      "color": "",
-      "price": "AU$9,285",
-      "url": "https://www.hermes.com/au/en/product/arcon-slim-bag-H087032CPAB/"
-    },
-    "02802aa49caec196": {
-      "product_id": "02802aa49caec196",
-      "name": "Evelyne III 29 bag",
-      "color": "",
-      "price": "AU$6,745",
-      "url": "https://www.hermes.com/au/en/product/evelyne-iii-29-bag-H056277CK37/"
+      "price": "AU$12,270",
+      "url": "https://www.hermes.com/au/en/product/plume-mini-bag-H048263CK3Q/"
     },
     "0f6d903cbe778232": {
       "product_id": "0f6d903cbe778232",
@@ -204,34 +309,6 @@
       "price": "AU$5,040",
       "url": "https://www.hermes.com/au/en/product/garden-party-30-bag-H069573CKDO/"
     },
-    "c8cf7714321140b1": {
-      "product_id": "c8cf7714321140b1",
-      "name": "P'tit Arcon Toile & Cuir bag",
-      "color": "",
-      "price": "AU$8,510",
-      "url": "https://www.hermes.com/au/en/product/p-tit-arcon-toile-and-cuir-bag-H086394CKAA/"
-    },
-    "4328a9cd67a1b5e1": {
-      "product_id": "4328a9cd67a1b5e1",
-      "name": "Medor bag",
-      "color": "",
-      "price": "AU$18,015",
-      "url": "https://www.hermes.com/au/en/product/medor-bag-H085055CKAA/"
-    },
-    "8d3a33005b47bbfe": {
-      "product_id": "8d3a33005b47bbfe",
-      "name": "Jypsiere mini bag",
-      "color": "",
-      "price": "AU$15,140",
-      "url": "https://www.hermes.com/au/en/product/jypsiere-mini-bag-H088004CC18/"
-    },
-    "d0d388f433f0a191": {
-      "product_id": "d0d388f433f0a191",
-      "name": "24/24 - 21 bag",
-      "color": "",
-      "price": "AU$20,225",
-      "url": "https://www.hermes.com/au/en/product/2424-21-bag-H085849CCAB/"
-    },
     "e722223a9a2772bc": {
       "product_id": "e722223a9a2772bc",
       "name": "Picotin Lock 18 pocket bag",
@@ -245,83 +322,6 @@
       "color": "",
       "price": "AU$15,495",
       "url": "https://www.hermes.com/au/en/product/seau-mousqueton-bag-H085751CKAA/"
-    },
-    "001ff34204095146": {
-      "product_id": "001ff34204095146",
-      "name": "Bel-Il bag",
-      "color": "",
-      "price": "AU$8,070",
-      "url": "https://www.hermes.com/au/en/product/bel-il-bag-H088537CKAB/"
-    },
-    "f753743d8fc48de4": {
-      "product_id": "f753743d8fc48de4",
-      "name": "Mallette bag",
-      "color": "",
-      "price": "AU$15,695",
-      "url": "https://www.hermes.com/au/en/product/mallette-bag-H087970CT37/"
-    },
-    "055c204dedd8f01b": {
-      "product_id": "055c204dedd8f01b",
-      "name": "Hermès Videpoches bag",
-      "color": "",
-      "price": "AU$5,535",
-      "url": "https://www.hermes.com/au/en/product/hermes-videpoches-bag-H087987CK18/"
-    },
-    "f54f3cd627e36ec3": {
-      "product_id": "f54f3cd627e36ec3",
-      "name": "Neo Garden Voyage 41 bredies bag",
-      "color": "",
-      "price": "AU$14,590",
-      "url": "https://www.hermes.com/au/en/product/neo-garden-voyage-41-bredies-bag-H087934CKAA/"
-    },
-    "e3514e5b4f5f2ced": {
-      "product_id": "e3514e5b4f5f2ced",
-      "name": "Lassoie Hermès bag",
-      "color": "",
-      "price": "AU$7,185",
-      "url": "https://www.hermes.com/au/en/product/lassoie-hermes-bag-H087076CKAE/"
-    },
-    "1aeea02d2e365f32": {
-      "product_id": "1aeea02d2e365f32",
-      "name": "Neo Garden Voyage 41 bredies bag",
-      "color": "",
-      "price": "AU$14,590",
-      "url": "https://www.hermes.com/au/en/product/neo-garden-voyage-41-bredies-bag-H087934CKAB/"
-    },
-    "40fcbac9f9d46fe7": {
-      "product_id": "40fcbac9f9d46fe7",
-      "name": "Hermès Videpoches bag",
-      "color": "",
-      "price": "AU$6,845",
-      "url": "https://www.hermes.com/au/en/product/hermes-videpoches-bag-H085760CKAE/"
-    },
-    "247fa85d11c4c74b": {
-      "product_id": "247fa85d11c4c74b",
-      "name": "Herbag Zip 31 laque bag",
-      "color": "",
-      "price": "AU$5,970",
-      "url": "https://www.hermes.com/au/en/product/herbag-zip-31-laque-bag-H084267CCAH/"
-    },
-    "a51b6eb39b130cd6": {
-      "product_id": "a51b6eb39b130cd6",
-      "name": "Faubourg Express bag",
-      "color": "",
-      "price": "AU$17,460",
-      "url": "https://www.hermes.com/au/en/product/faubourg-express-bag-H086409CK89/"
-    },
-    "3ffb5d464c208bf2": {
-      "product_id": "3ffb5d464c208bf2",
-      "name": "Jypsiere mini bag",
-      "color": "",
-      "price": "AU$15,140",
-      "url": "https://www.hermes.com/au/en/product/jypsiere-mini-bag-H088004CC7U/"
-    },
-    "e49cb5637448929b": {
-      "product_id": "e49cb5637448929b",
-      "name": "Evelyne 16 Sellier bag",
-      "color": "",
-      "price": "AU$6,080",
-      "url": "https://www.hermes.com/au/en/product/evelyne-16-sellier-bag-H087080CC89/"
     }
   }
 }
