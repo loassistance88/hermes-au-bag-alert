@@ -1,5 +1,5 @@
 {
-  "last_checked_at": "2026-12-09T07:03:16.727440+00:00",
+  "last_checked_at": "2026-12-09T22:19:53.901869+00:00",
   "seen_ids": [
     "3ffb5d464c208bf2",
     "247fa85d11c4c74b",
@@ -23,7 +23,6 @@
     "f753743d8fc48de4",
     "33b8e0012f74f716",
     "11fe56139520bc18",
-    "da64c17243551bad",
     "50accf30ac2d31fb",
     "bab153afe9971f55",
     "d0d388f433f0a191",
@@ -37,10 +36,11 @@
     "65c21c1a4e0ca569",
     "22ade1175c422fea",
     "05ae918f6495bf4f",
-    "0f6d903cbe778232",
     "4b20edcf4e28929d",
     "f637ec6413556ad4",
-    "e722223a9a2772bc"
+    "e722223a9a2772bc",
+    "51c5c910e99aaaff",
+    "77cc2e2a453b6785"
   ],
   "products": {
     "3ffb5d464c208bf2": {
@@ -197,13 +197,6 @@
       "price": "AU$9,175",
       "url": "https://www.hermes.com/au/en/product/steeple-28-bag-H083610CKAA/"
     },
-    "da64c17243551bad": {
-      "product_id": "da64c17243551bad",
-      "name": "Evelyne 16 Sellier bag",
-      "color": "",
-      "price": "AU$6,080",
-      "url": "https://www.hermes.com/au/en/product/evelyne-16-sellier-bag-H087080CC37/"
-    },
     "50accf30ac2d31fb": {
       "product_id": "50accf30ac2d31fb",
       "name": "Double Longe bag",
@@ -295,13 +288,6 @@
       "price": "AU$12,270",
       "url": "https://www.hermes.com/au/en/product/plume-mini-bag-H048263CK3Q/"
     },
-    "0f6d903cbe778232": {
-      "product_id": "0f6d903cbe778232",
-      "name": "Lindy 26 bag",
-      "color": "",
-      "price": "AU$17,130",
-      "url": "https://www.hermes.com/au/en/product/lindy-26-bag-H060950CK55/"
-    },
     "4b20edcf4e28929d": {
       "product_id": "4b20edcf4e28929d",
       "name": "Garden Party 30 bag",
@@ -322,6 +308,20 @@
       "color": "",
       "price": "AU$7,405",
       "url": "https://www.hermes.com/au/en/product/picotin-lock-18-pocket-bag-H083189CKBM/"
+    },
+    "51c5c910e99aaaff": {
+      "product_id": "51c5c910e99aaaff",
+      "name": "Seau Mousqueton bag",
+      "color": "",
+      "price": "AU$15,495",
+      "url": "https://www.hermes.com/au/en/product/seau-mousqueton-bag-H085751CKAA/"
+    },
+    "77cc2e2a453b6785": {
+      "product_id": "77cc2e2a453b6785",
+      "name": "Garden Party 36 bag",
+      "color": "",
+      "price": "AU$5,505",
+      "url": "https://www.hermes.com/au/en/product/garden-party-36-bag-H038587CKDT/"
     }
   }
 }
