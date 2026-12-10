@@ -1,5 +1,5 @@
 {
-  "last_checked_at": "2026-12-09T22:19:53.901869+00:00",
+  "last_checked_at": "2026-12-10T10:33:12.897018+00:00",
   "seen_ids": [
     "3ffb5d464c208bf2",
     "247fa85d11c4c74b",
@@ -40,7 +40,7 @@
     "f637ec6413556ad4",
     "e722223a9a2772bc",
     "51c5c910e99aaaff",
-    "77cc2e2a453b6785"
+    "08bca75acc985486"
   ],
   "products": {
     "3ffb5d464c208bf2": {
@@ -316,12 +316,12 @@
       "price": "AU$15,495",
       "url": "https://www.hermes.com/au/en/product/seau-mousqueton-bag-H085751CKAA/"
     },
-    "77cc2e2a453b6785": {
-      "product_id": "77cc2e2a453b6785",
-      "name": "Garden Party 36 bag",
+    "08bca75acc985486": {
+      "product_id": "08bca75acc985486",
+      "name": "P'tit Arcon bag",
       "color": "",
-      "price": "AU$5,505",
-      "url": "https://www.hermes.com/au/en/product/garden-party-36-bag-H038587CKDT/"
+      "price": "AU$8,730",
+      "url": "https://www.hermes.com/au/en/product/p-tit-arcon-bag-H085668CKAY/"
     }
   }
 }
