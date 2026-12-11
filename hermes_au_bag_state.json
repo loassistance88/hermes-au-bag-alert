@@ -1,6 +1,7 @@
 {
-  "last_checked_at": "2026-12-10T10:33:12.897018+00:00",
+  "last_checked_at": "2026-12-11T03:48:26.853809+00:00",
   "seen_ids": [
+    "638a0c5147027a23",
     "3ffb5d464c208bf2",
     "247fa85d11c4c74b",
     "4328a9cd67a1b5e1",
@@ -21,7 +22,6 @@
     "efbffb22f1474ef5",
     "f8e8b3ea7535fcf8",
     "f753743d8fc48de4",
-    "33b8e0012f74f716",
     "11fe56139520bc18",
     "50accf30ac2d31fb",
     "bab153afe9971f55",
@@ -30,12 +30,12 @@
     "0ecc83d54d57f0a9",
     "750c28c4150d7faa",
     "2ee1b95b72a6e92e",
-    "8d3a33005b47bbfe",
     "89bc19914974f9d0",
     "c267714efa0b533c",
     "65c21c1a4e0ca569",
     "22ade1175c422fea",
     "05ae918f6495bf4f",
+    "d2e2899ce86a5518",
     "4b20edcf4e28929d",
     "f637ec6413556ad4",
     "e722223a9a2772bc",
@@ -43,6 +43,13 @@
     "08bca75acc985486"
   ],
   "products": {
+    "638a0c5147027a23": {
+      "product_id": "638a0c5147027a23",
+      "name": "Jypsiere mini Toile & Cuir bag",
+      "color": "",
+      "price": "AU$14,255",
+      "url": "https://www.hermes.com/au/en/product/jypsiere-mini-toile-and-cuir-bag-H087119CKAA/"
+    },
     "3ffb5d464c208bf2": {
       "product_id": "3ffb5d464c208bf2",
       "name": "Jypsiere mini bag",
@@ -183,13 +190,6 @@
       "price": "AU$15,695",
       "url": "https://www.hermes.com/au/en/product/mallette-bag-H087970CT37/"
     },
-    "33b8e0012f74f716": {
-      "product_id": "33b8e0012f74f716",
-      "name": "Hermès In-the-Loop 18 bag",
-      "color": "",
-      "price": "AU$8,400",
-      "url": "https://www.hermes.com/au/en/product/hermes-in-the-loop-18-bag-H084274CCAB/"
-    },
     "11fe56139520bc18": {
       "product_id": "11fe56139520bc18",
       "name": "Steeple 28 bag",
@@ -246,13 +246,6 @@
       "price": "AU$8,400",
       "url": "https://www.hermes.com/au/en/product/hermes-in-the-loop-18-bag-H084274CCAA/"
     },
-    "8d3a33005b47bbfe": {
-      "product_id": "8d3a33005b47bbfe",
-      "name": "Jypsiere mini bag",
-      "color": "",
-      "price": "AU$15,140",
-      "url": "https://www.hermes.com/au/en/product/jypsiere-mini-bag-H088004CC18/"
-    },
     "89bc19914974f9d0": {
       "product_id": "89bc19914974f9d0",
       "name": "Evelyne III 29 bag",
@@ -287,6 +280,13 @@
       "color": "",
       "price": "AU$12,270",
       "url": "https://www.hermes.com/au/en/product/plume-mini-bag-H048263CK3Q/"
+    },
+    "d2e2899ce86a5518": {
+      "product_id": "d2e2899ce86a5518",
+      "name": "Jypsiere mini bag",
+      "color": "",
+      "price": "AU$15,140",
+      "url": "https://www.hermes.com/au/en/product/jypsiere-mini-bag-H088004CC55/"
     },
     "4b20edcf4e28929d": {
       "product_id": "4b20edcf4e28929d",
