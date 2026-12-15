@@ -1,11 +1,10 @@
 {
-  "last_checked_at": "2026-12-14T06:31:02.302854+00:00",
+  "last_checked_at": "2026-12-15T02:34:31.550326+00:00",
   "seen_ids": [
     "638a0c5147027a23",
     "3ffb5d464c208bf2",
     "247fa85d11c4c74b",
     "4328a9cd67a1b5e1",
-    "82d27d6c6bc39bff",
     "a51b6eb39b130cd6",
     "001ff34204095146",
     "e3514e5b4f5f2ced",
@@ -14,8 +13,6 @@
     "0fb080a967a378a1",
     "728f91fdda29837b",
     "ecfe6985376a8add",
-    "0c5b5e17a6de0714",
-    "718dfa192a6b49af",
     "02802aa49caec196",
     "a87b64a78aa48006",
     "c8cf7714321140b1",
@@ -38,9 +35,12 @@
     "d2e2899ce86a5518",
     "4b20edcf4e28929d",
     "f637ec6413556ad4",
+    "4a178e8cc3a1a50d",
+    "8da50ef7f942d996",
     "e722223a9a2772bc",
     "51c5c910e99aaaff",
-    "08bca75acc985486"
+    "08bca75acc985486",
+    "e3a23b9ec2a5f1e9"
   ],
   "products": {
     "638a0c5147027a23": {
@@ -70,13 +70,6 @@
       "color": "",
       "price": "AU$18,015",
       "url": "https://www.hermes.com/au/en/product/medor-bag-H085055CKAA/"
-    },
-    "82d27d6c6bc39bff": {
-      "product_id": "82d27d6c6bc39bff",
-      "name": "24/24 - 29 bag",
-      "color": "",
-      "price": "AU$18,565",
-      "url": "https://www.hermes.com/au/en/product/2424-29-bag-H075240CKAE/"
     },
     "a51b6eb39b130cd6": {
       "product_id": "a51b6eb39b130cd6",
@@ -133,20 +126,6 @@
       "color": "",
       "price": "AU$8,070",
       "url": "https://www.hermes.com/au/en/product/bel-il-bag-H088537CKAA/"
-    },
-    "0c5b5e17a6de0714": {
-      "product_id": "0c5b5e17a6de0714",
-      "name": "Roulis mini bag",
-      "color": "",
-      "price": "AU$15,360",
-      "url": "https://www.hermes.com/au/en/product/roulis-mini-bag-H070510CP37/"
-    },
-    "718dfa192a6b49af": {
-      "product_id": "718dfa192a6b49af",
-      "name": "Jige Elan 29 clutch",
-      "color": "",
-      "price": "AU$8,070",
-      "url": "https://www.hermes.com/au/en/product/jige-elan-29-clutch-H048490CA37/"
     },
     "02802aa49caec196": {
       "product_id": "02802aa49caec196",
@@ -302,6 +281,20 @@
       "price": "AU$5,395",
       "url": "https://www.hermes.com/au/en/product/herbag-zip-31-bag-H079091CKAG/"
     },
+    "4a178e8cc3a1a50d": {
+      "product_id": "4a178e8cc3a1a50d",
+      "name": "24/24 - 29 bag",
+      "color": "",
+      "price": "AU$18,565",
+      "url": "https://www.hermes.com/au/en/product/2424-29-bag-H075240CCAE/"
+    },
+    "8da50ef7f942d996": {
+      "product_id": "8da50ef7f942d996",
+      "name": "Faubourg Express bag",
+      "color": "",
+      "price": "AU$17,020",
+      "url": "https://www.hermes.com/au/en/product/faubourg-express-bag-H086410CK18/"
+    },
     "e722223a9a2772bc": {
       "product_id": "e722223a9a2772bc",
       "name": "Picotin Lock 18 pocket bag",
@@ -322,6 +315,13 @@
       "color": "",
       "price": "AU$8,730",
       "url": "https://www.hermes.com/au/en/product/p-tit-arcon-bag-H085668CKAY/"
+    },
+    "e3a23b9ec2a5f1e9": {
+      "product_id": "e3a23b9ec2a5f1e9",
+      "name": "Picotin Lock 18 bag",
+      "color": "",
+      "price": "AU$6,080",
+      "url": "https://www.hermes.com/au/en/product/picotin-lock-18-bag-H056289CKK6/"
     }
   }
 }
