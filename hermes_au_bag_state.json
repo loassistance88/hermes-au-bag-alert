@@ -1,5 +1,5 @@
 {
-  "last_checked_at": "2026-12-16T09:49:47.644791+00:00",
+  "last_checked_at": "2026-12-16T19:42:51.110579+00:00",
   "seen_ids": [
     "ecfe6985376a8add",
     "638a0c5147027a23",
@@ -27,7 +27,7 @@
     "bab153afe9971f55",
     "4a59d2da081a4099",
     "0ecc83d54d57f0a9",
-    "750c28c4150d7faa",
+    "d9e539cfd985870a",
     "89bc19914974f9d0",
     "c267714efa0b533c",
     "65c21c1a4e0ca569",
@@ -59,7 +59,7 @@
     },
     "5c71c2d1f75328b6": {
       "product_id": "5c71c2d1f75328b6",
-      "name": "Hermès In-the-Loop 23 bag",
+      "name": "Hermes In the Loop 23 bag",
       "color": "",
       "price": "AU$8,955",
       "url": "https://www.hermes.com/au/en/product/hermes-in-the-loop-23-bag-H084116CCAB/"
@@ -73,14 +73,14 @@
     },
     "c8cf7714321140b1": {
       "product_id": "c8cf7714321140b1",
-      "name": "P'tit Arcon Toile & Cuir bag",
+      "name": "P'tit Arçon Toile & Cuir bag",
       "color": "",
       "price": "AU$8,510",
       "url": "https://www.hermes.com/au/en/product/p-tit-arcon-toile-and-cuir-bag-H086394CKAA/"
     },
     "efbffb22f1474ef5": {
       "product_id": "efbffb22f1474ef5",
-      "name": "Arcon slim bag",
+      "name": "Arçon slim bag",
       "color": "",
       "price": "AU$9,285",
       "url": "https://www.hermes.com/au/en/product/arcon-slim-bag-H087032CPAB/"
@@ -185,7 +185,7 @@
     },
     "f8e8b3ea7535fcf8": {
       "product_id": "f8e8b3ea7535fcf8",
-      "name": "Hermès Geta slim bag",
+      "name": "Hermes Geta slim bag",
       "color": "",
       "price": "AU$11,715",
       "url": "https://www.hermes.com/au/en/product/hermes-geta-slim-bag-H086918CCAA/"
@@ -225,12 +225,12 @@
       "price": "AU$10,830",
       "url": "https://www.hermes.com/au/en/product/double-longe-bag-H087953CKAF/"
     },
-    "750c28c4150d7faa": {
-      "product_id": "750c28c4150d7faa",
-      "name": "In-the-Loop plush belt bag",
+    "d9e539cfd985870a": {
+      "product_id": "d9e539cfd985870a",
+      "name": "Hermes In the Loop plush belt bag",
       "color": "",
       "price": "AU$12,710",
-      "url": "https://www.hermes.com/au/en/product/in-the-loop-plush-belt-bag-H084987CKAB/"
+      "url": "https://www.hermes.com/au/en/product/hermes-in-the-loop-plush-belt-bag-H084987CKAB/"
     },
     "89bc19914974f9d0": {
       "product_id": "89bc19914974f9d0",
@@ -255,7 +255,7 @@
     },
     "22ade1175c422fea": {
       "product_id": "22ade1175c422fea",
-      "name": "Hermès Della Cavalleria Elan bag",
+      "name": "Hermes Della Cavalleria Elan bag",
       "color": "",
       "price": "AU$13,040",
       "url": "https://www.hermes.com/au/en/product/hermes-della-cavalleria-elan-bag-H084658CK18/"
@@ -269,7 +269,7 @@
     },
     "6596d2fa8ecaad76": {
       "product_id": "6596d2fa8ecaad76",
-      "name": "Hermès In-the-Loop 18 bag",
+      "name": "Hermes In the Loop 18 bag",
       "color": "",
       "price": "AU$8,400",
       "url": "https://www.hermes.com/au/en/product/hermes-in-the-loop-18-bag-H084274CKBW/"
