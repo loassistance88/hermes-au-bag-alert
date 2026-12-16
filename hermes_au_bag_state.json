@@ -1,16 +1,14 @@
 {
-  "last_checked_at": "2026-12-15T22:07:21.817089+00:00",
+  "last_checked_at": "2026-12-16T09:49:47.644791+00:00",
   "seen_ids": [
     "ecfe6985376a8add",
     "638a0c5147027a23",
-    "f637ec6413556ad4",
     "5c71c2d1f75328b6",
     "11fe56139520bc18",
     "c8cf7714321140b1",
     "efbffb22f1474ef5",
     "d0d388f433f0a191",
     "3ffb5d464c208bf2",
-    "247fa85d11c4c74b",
     "4328a9cd67a1b5e1",
     "a51b6eb39b130cd6",
     "001ff34204095146",
@@ -37,7 +35,9 @@
     "05ae918f6495bf4f",
     "6596d2fa8ecaad76",
     "d2e2899ce86a5518",
+    "fbc90c1c387774bb",
     "4b20edcf4e28929d",
+    "27d7e3db4ebbfecb",
     "8da50ef7f942d996",
     "e722223a9a2772bc",
     "51c5c910e99aaaff"
@@ -56,13 +56,6 @@
       "color": "",
       "price": "AU$14,255",
       "url": "https://www.hermes.com/au/en/product/jypsiere-mini-toile-and-cuir-bag-H087119CKAA/"
-    },
-    "f637ec6413556ad4": {
-      "product_id": "f637ec6413556ad4",
-      "name": "Herbag Zip 31 bag",
-      "color": "",
-      "price": "AU$5,395",
-      "url": "https://www.hermes.com/au/en/product/herbag-zip-31-bag-H079091CKAG/"
     },
     "5c71c2d1f75328b6": {
       "product_id": "5c71c2d1f75328b6",
@@ -105,13 +98,6 @@
       "color": "",
       "price": "AU$15,140",
       "url": "https://www.hermes.com/au/en/product/jypsiere-mini-bag-H088004CC7U/"
-    },
-    "247fa85d11c4c74b": {
-      "product_id": "247fa85d11c4c74b",
-      "name": "Herbag Zip 31 laque bag",
-      "color": "",
-      "price": "AU$5,970",
-      "url": "https://www.hermes.com/au/en/product/herbag-zip-31-laque-bag-H084267CCAH/"
     },
     "4328a9cd67a1b5e1": {
       "product_id": "4328a9cd67a1b5e1",
@@ -295,12 +281,26 @@
       "price": "AU$15,140",
       "url": "https://www.hermes.com/au/en/product/jypsiere-mini-bag-H088004CC55/"
     },
+    "fbc90c1c387774bb": {
+      "product_id": "fbc90c1c387774bb",
+      "name": "Herbag Zip 31 bag",
+      "color": "",
+      "price": "AU$5,395",
+      "url": "https://www.hermes.com/au/en/product/herbag-zip-31-bag-H079091CKBZ/"
+    },
     "4b20edcf4e28929d": {
       "product_id": "4b20edcf4e28929d",
       "name": "Garden Party 30 bag",
       "color": "",
       "price": "AU$5,040",
       "url": "https://www.hermes.com/au/en/product/garden-party-30-bag-H069573CKDO/"
+    },
+    "27d7e3db4ebbfecb": {
+      "product_id": "27d7e3db4ebbfecb",
+      "name": "Herbag Zip 31 bag",
+      "color": "",
+      "price": "AU$5,395",
+      "url": "https://www.hermes.com/au/en/product/herbag-zip-31-bag-H078971CKBZ/"
     },
     "8da50ef7f942d996": {
       "product_id": "8da50ef7f942d996",
