@@ -1,5 +1,5 @@
 {
-  "last_checked_at": "2026-12-17T07:16:03.694589+00:00",
+  "last_checked_at": "2026-12-17T14:28:26.845208+00:00",
   "seen_ids": [
     "156471be2f63fb9e",
     "ecfe6985376a8add",
@@ -35,12 +35,12 @@
     "22ade1175c422fea",
     "05ae918f6495bf4f",
     "6596d2fa8ecaad76",
-    "b6075c930b9c09f0",
     "d2e2899ce86a5518",
-    "10ca2d4aa872c389",
     "fbc90c1c387774bb",
     "4b20edcf4e28929d",
-    "27d7e3db4ebbfecb"
+    "27d7e3db4ebbfecb",
+    "8da50ef7f942d996",
+    "e722223a9a2772bc"
   ],
   "products": {
     "156471be2f63fb9e": {
@@ -281,26 +281,12 @@
       "price": "AU$8,400",
       "url": "https://www.hermes.com/au/en/product/hermes-in-the-loop-18-bag-H084274CKBW/"
     },
-    "b6075c930b9c09f0": {
-      "product_id": "b6075c930b9c09f0",
-      "name": "Garden Party 30 bag",
-      "color": "",
-      "price": "AU$5,040",
-      "url": "https://www.hermes.com/au/en/product/garden-party-30-bag-H051551CKCV/"
-    },
     "d2e2899ce86a5518": {
       "product_id": "d2e2899ce86a5518",
       "name": "Jypsiere mini bag",
       "color": "",
       "price": "AU$15,140",
       "url": "https://www.hermes.com/au/en/product/jypsiere-mini-bag-H088004CC55/"
-    },
-    "10ca2d4aa872c389": {
-      "product_id": "10ca2d4aa872c389",
-      "name": "Picotin Lock 22 bag",
-      "color": "",
-      "price": "AU$6,520",
-      "url": "https://www.hermes.com/au/en/product/picotin-lock-22-bag-H060991CC37/"
     },
     "fbc90c1c387774bb": {
       "product_id": "fbc90c1c387774bb",
@@ -322,6 +308,20 @@
       "color": "",
       "price": "AU$5,395",
       "url": "https://www.hermes.com/au/en/product/herbag-zip-31-bag-H078971CKBZ/"
+    },
+    "8da50ef7f942d996": {
+      "product_id": "8da50ef7f942d996",
+      "name": "Faubourg Express bag",
+      "color": "",
+      "price": "AU$17,020",
+      "url": "https://www.hermes.com/au/en/product/faubourg-express-bag-H086410CK18/"
+    },
+    "e722223a9a2772bc": {
+      "product_id": "e722223a9a2772bc",
+      "name": "Picotin Lock 18 pocket bag",
+      "color": "",
+      "price": "AU$7,405",
+      "url": "https://www.hermes.com/au/en/product/picotin-lock-18-pocket-bag-H083189CKBM/"
     }
   }
 }
