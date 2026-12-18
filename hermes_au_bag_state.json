@@ -1,5 +1,5 @@
 {
-  "last_checked_at": "2026-12-18T01:56:53.703018+00:00",
+  "last_checked_at": "2026-12-18T07:56:01.910095+00:00",
   "seen_ids": [
     "156471be2f63fb9e",
     "d2e2899ce86a5518",
@@ -27,7 +27,6 @@
     "89bc19914974f9d0",
     "3ffb5d464c208bf2",
     "4328a9cd67a1b5e1",
-    "99b2b19dc1e1fe9d",
     "a51b6eb39b130cd6",
     "001ff34204095146",
     "e3514e5b4f5f2ced",
@@ -40,7 +39,8 @@
     "644ed0227342f2d8",
     "a87b64a78aa48006",
     "f8e8b3ea7535fcf8",
-    "50accf30ac2d31fb"
+    "50accf30ac2d31fb",
+    "bab153afe9971f55"
   ],
   "products": {
     "156471be2f63fb9e": {
@@ -225,13 +225,6 @@
       "price": "AU$18,015",
       "url": "https://www.hermes.com/au/en/product/medor-bag-H085055CKAA/"
     },
-    "99b2b19dc1e1fe9d": {
-      "product_id": "99b2b19dc1e1fe9d",
-      "name": "Herbag Zip 20 bag",
-      "color": "",
-      "price": "AU$4,885",
-      "url": "https://www.hermes.com/au/en/product/herbag-zip-20-bag-H085414CCAF/"
-    },
     "a51b6eb39b130cd6": {
       "product_id": "a51b6eb39b130cd6",
       "name": "Faubourg Express bag",
@@ -322,6 +315,13 @@
       "color": "",
       "price": "AU$10,830",
       "url": "https://www.hermes.com/au/en/product/double-longe-bag-H087953CKAG/"
+    },
+    "bab153afe9971f55": {
+      "product_id": "bab153afe9971f55",
+      "name": "Plume 28 bag",
+      "color": "",
+      "price": "AU$17,460",
+      "url": "https://www.hermes.com/au/en/product/plume-28-bag-H087095CK37/"
     }
   }
 }
