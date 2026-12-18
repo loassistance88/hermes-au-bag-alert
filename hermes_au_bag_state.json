@@ -1,11 +1,10 @@
 {
-  "last_checked_at": "2026-12-18T07:56:01.910095+00:00",
+  "last_checked_at": "2026-12-18T14:49:16.942807+00:00",
   "seen_ids": [
     "156471be2f63fb9e",
     "d2e2899ce86a5518",
     "05ae918f6495bf4f",
     "27ab331aeec5d087",
-    "f0550977671faf55",
     "e3a23b9ec2a5f1e9",
     "08bca75acc985486",
     "11fe56139520bc18",
@@ -40,7 +39,8 @@
     "a87b64a78aa48006",
     "f8e8b3ea7535fcf8",
     "50accf30ac2d31fb",
-    "bab153afe9971f55"
+    "bab153afe9971f55",
+    "4a59d2da081a4099"
   ],
   "products": {
     "156471be2f63fb9e": {
@@ -70,13 +70,6 @@
       "color": "",
       "price": "AU$6,080",
       "url": "https://www.hermes.com/au/en/product/picotin-lock-18-bag-H056289CKS3/"
-    },
-    "f0550977671faf55": {
-      "product_id": "f0550977671faf55",
-      "name": "Lindy 26 bag",
-      "color": "",
-      "price": "AU$17,130",
-      "url": "https://www.hermes.com/au/en/product/lindy-26-bag-H060950CK6U/"
     },
     "e3a23b9ec2a5f1e9": {
       "product_id": "e3a23b9ec2a5f1e9",
@@ -322,6 +315,13 @@
       "color": "",
       "price": "AU$17,460",
       "url": "https://www.hermes.com/au/en/product/plume-28-bag-H087095CK37/"
+    },
+    "4a59d2da081a4099": {
+      "product_id": "4a59d2da081a4099",
+      "name": "Herbag Zip 31 bag",
+      "color": "",
+      "price": "AU$5,395",
+      "url": "https://www.hermes.com/au/en/product/herbag-zip-31-bag-H078971CKCV/"
     }
   }
 }
