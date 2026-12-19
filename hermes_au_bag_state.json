@@ -1,5 +1,5 @@
 {
-  "last_checked_at": "2026-12-19T01:57:45.247611+00:00",
+  "last_checked_at": "2026-12-19T07:43:22.612008+00:00",
   "seen_ids": [
     "156471be2f63fb9e",
     "d2e2899ce86a5518",
@@ -17,7 +17,6 @@
     "f753743d8fc48de4",
     "02802aa49caec196",
     "c267714efa0b533c",
-    "1dbb98739b97e953",
     "65c21c1a4e0ca569",
     "fbc90c1c387774bb",
     "8da50ef7f942d996",
@@ -40,7 +39,8 @@
     "f8e8b3ea7535fcf8",
     "50accf30ac2d31fb",
     "bab153afe9971f55",
-    "4a59d2da081a4099"
+    "4a59d2da081a4099",
+    "0ecc83d54d57f0a9"
   ],
   "products": {
     "156471be2f63fb9e": {
@@ -154,13 +154,6 @@
       "color": "",
       "price": "AU$12,270",
       "url": "https://www.hermes.com/au/en/product/plume-mini-bag-H048263CK18/"
-    },
-    "1dbb98739b97e953": {
-      "product_id": "1dbb98739b97e953",
-      "name": "24/24 - 21 bag",
-      "color": "",
-      "price": "AU$17,020",
-      "url": "https://www.hermes.com/au/en/product/2424-21-bag-H082153CCBH/"
     },
     "65c21c1a4e0ca569": {
       "product_id": "65c21c1a4e0ca569",
@@ -322,6 +315,13 @@
       "color": "",
       "price": "AU$5,395",
       "url": "https://www.hermes.com/au/en/product/herbag-zip-31-bag-H078971CKCV/"
+    },
+    "0ecc83d54d57f0a9": {
+      "product_id": "0ecc83d54d57f0a9",
+      "name": "Double Longe bag",
+      "color": "",
+      "price": "AU$10,830",
+      "url": "https://www.hermes.com/au/en/product/double-longe-bag-H087953CKAF/"
     }
   }
 }
