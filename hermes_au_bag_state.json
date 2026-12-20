@@ -1,11 +1,10 @@
 {
-  "last_checked_at": "2026-12-20T08:42:20.482783+00:00",
+  "last_checked_at": "2026-12-20T14:53:20.892818+00:00",
   "seen_ids": [
     "156471be2f63fb9e",
     "d2e2899ce86a5518",
     "05ae918f6495bf4f",
     "27ab331aeec5d087",
-    "e3a23b9ec2a5f1e9",
     "08bca75acc985486",
     "11fe56139520bc18",
     "ecfe6985376a8add",
@@ -40,7 +39,8 @@
     "50accf30ac2d31fb",
     "bab153afe9971f55",
     "4a59d2da081a4099",
-    "0ecc83d54d57f0a9"
+    "0ecc83d54d57f0a9",
+    "d9e539cfd985870a"
   ],
   "products": {
     "156471be2f63fb9e": {
@@ -70,13 +70,6 @@
       "color": "",
       "price": "AU$6,080",
       "url": "https://www.hermes.com/au/en/product/picotin-lock-18-bag-H056289CKS3/"
-    },
-    "e3a23b9ec2a5f1e9": {
-      "product_id": "e3a23b9ec2a5f1e9",
-      "name": "Picotin Lock 18 bag",
-      "color": "",
-      "price": "AU$6,080",
-      "url": "https://www.hermes.com/au/en/product/picotin-lock-18-bag-H056289CKK6/"
     },
     "08bca75acc985486": {
       "product_id": "08bca75acc985486",
@@ -322,6 +315,13 @@
       "color": "",
       "price": "AU$10,830",
       "url": "https://www.hermes.com/au/en/product/double-longe-bag-H087953CKAF/"
+    },
+    "d9e539cfd985870a": {
+      "product_id": "d9e539cfd985870a",
+      "name": "Hermes In the Loop plush belt bag",
+      "color": "",
+      "price": "AU$12,710",
+      "url": "https://www.hermes.com/au/en/product/hermes-in-the-loop-plush-belt-bag-H084987CKAB/"
     }
   }
 }
