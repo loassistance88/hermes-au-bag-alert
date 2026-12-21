@@ -1,5 +1,5 @@
 {
-  "last_checked_at": "2026-12-20T22:17:23.869641+00:00",
+  "last_checked_at": "2026-12-21T01:22:50.965284+00:00",
   "seen_ids": [
     "156471be2f63fb9e",
     "d2e2899ce86a5518",
@@ -28,7 +28,6 @@
     "e3514e5b4f5f2ced",
     "d4d9ad67cd3790a0",
     "64ebf936699d2e7d",
-    "0fb080a967a378a1",
     "728f91fdda29837b",
     "4a178e8cc3a1a50d",
     "091962f2877a1f73",
@@ -40,7 +39,8 @@
     "4a59d2da081a4099",
     "0ecc83d54d57f0a9",
     "d9e539cfd985870a",
-    "7dba62a0af2d5858"
+    "7dba62a0af2d5858",
+    "27d7e3db4ebbfecb"
   ],
   "products": {
     "156471be2f63fb9e": {
@@ -232,13 +232,6 @@
       "price": "AU$13,485",
       "url": "https://www.hermes.com/au/en/product/le-petit-sac-bag-H087968CC89/"
     },
-    "0fb080a967a378a1": {
-      "product_id": "0fb080a967a378a1",
-      "name": "Sanglons clutch",
-      "color": "",
-      "price": "AU$14,920",
-      "url": "https://www.hermes.com/au/en/product/sanglons-clutch-H086955CC89/"
-    },
     "728f91fdda29837b": {
       "product_id": "728f91fdda29837b",
       "name": "Mini Medor bag",
@@ -322,6 +315,13 @@
       "color": "",
       "price": "AU$14,920",
       "url": "https://www.hermes.com/au/en/product/sanglons-clutch-H086955CK89/"
+    },
+    "27d7e3db4ebbfecb": {
+      "product_id": "27d7e3db4ebbfecb",
+      "name": "Herbag Zip 31 bag",
+      "color": "",
+      "price": "AU$5,395",
+      "url": "https://www.hermes.com/au/en/product/herbag-zip-31-bag-H078971CKBZ/"
     }
   }
 }
