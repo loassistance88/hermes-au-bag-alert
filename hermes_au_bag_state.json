@@ -1,10 +1,11 @@
 {
-  "last_checked_at": "2026-12-22T23:24:07.517484+00:00",
+  "last_checked_at": "2026-12-23T03:30:38.559470+00:00",
   "seen_ids": [
     "0ecc83d54d57f0a9",
     "156471be2f63fb9e",
     "6596d2fa8ecaad76",
     "05ae918f6495bf4f",
+    "f637ec6413556ad4",
     "11fe56139520bc18",
     "6a3199f5c35b1f20",
     "ecfe6985376a8add",
@@ -22,6 +23,7 @@
     "6b5e8cd2dae3b72c",
     "22ade1175c422fea",
     "89bc19914974f9d0",
+    "247fa85d11c4c74b",
     "4328a9cd67a1b5e1",
     "00bdb46345363977",
     "adc9970b4ba7dd66",
@@ -38,8 +40,7 @@
     "a87b64a78aa48006",
     "50accf30ac2d31fb",
     "bab153afe9971f55",
-    "4a59d2da081a4099",
-    "d9e539cfd985870a"
+    "4a59d2da081a4099"
   ],
   "products": {
     "0ecc83d54d57f0a9": {
@@ -69,6 +70,13 @@
       "color": "",
       "price": "AU$12,270",
       "url": "https://www.hermes.com/au/en/product/plume-mini-bag-H048263CK3Q/"
+    },
+    "f637ec6413556ad4": {
+      "product_id": "f637ec6413556ad4",
+      "name": "Herbag Zip 31 bag",
+      "color": "",
+      "price": "AU$5,395",
+      "url": "https://www.hermes.com/au/en/product/herbag-zip-31-bag-H079091CKAG/"
     },
     "11fe56139520bc18": {
       "product_id": "11fe56139520bc18",
@@ -189,6 +197,13 @@
       "price": "AU$6,745",
       "url": "https://www.hermes.com/au/en/product/evelyne-iii-29-bag-H056277CK18/"
     },
+    "247fa85d11c4c74b": {
+      "product_id": "247fa85d11c4c74b",
+      "name": "Herbag Zip 31 laque bag",
+      "color": "",
+      "price": "AU$5,970",
+      "url": "https://www.hermes.com/au/en/product/herbag-zip-31-laque-bag-H084267CCAH/"
+    },
     "4328a9cd67a1b5e1": {
       "product_id": "4328a9cd67a1b5e1",
       "name": "Medor bag",
@@ -307,13 +322,6 @@
       "color": "",
       "price": "AU$5,395",
       "url": "https://www.hermes.com/au/en/product/herbag-zip-31-bag-H078971CKCV/"
-    },
-    "d9e539cfd985870a": {
-      "product_id": "d9e539cfd985870a",
-      "name": "Hermes In the Loop plush belt bag",
-      "color": "",
-      "price": "AU$12,710",
-      "url": "https://www.hermes.com/au/en/product/hermes-in-the-loop-plush-belt-bag-H084987CKAB/"
     }
   }
 }
