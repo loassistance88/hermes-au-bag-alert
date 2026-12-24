@@ -1,5 +1,5 @@
 {
-  "last_checked_at": "2026-12-24T02:43:14.941642+00:00",
+  "last_checked_at": "2026-12-24T09:29:15.511785+00:00",
   "seen_ids": [
     "0ecc83d54d57f0a9",
     "156471be2f63fb9e",
@@ -14,6 +14,11 @@
     "0cbc47e98e206cda",
     "f753743d8fc48de4",
     "02802aa49caec196",
+    "a87b64a78aa48006",
+    "4a59d2da081a4099",
+    "bab153afe9971f55",
+    "2ee1b95b72a6e92e",
+    "50accf30ac2d31fb",
     "c267714efa0b533c",
     "65c21c1a4e0ca569",
     "8da50ef7f942d996",
@@ -33,13 +38,9 @@
     "728f91fdda29837b",
     "4a178e8cc3a1a50d",
     "091962f2877a1f73",
-    "644ed0227342f2d8",
-    "a87b64a78aa48006",
-    "50accf30ac2d31fb",
-    "bab153afe9971f55",
-    "4a59d2da081a4099",
-    "d9e539cfd985870a",
-    "2ee1b95b72a6e92e"
+    "217d60d61dd7922b",
+    "7893738146582834",
+    "644ed0227342f2d8"
   ],
   "products": {
     "0ecc83d54d57f0a9": {
@@ -132,6 +133,41 @@
       "color": "",
       "price": "AU$6,745",
       "url": "https://www.hermes.com/au/en/product/evelyne-iii-29-bag-H056277CK37/"
+    },
+    "a87b64a78aa48006": {
+      "product_id": "a87b64a78aa48006",
+      "name": "Petit Tour 34 bag",
+      "color": "",
+      "price": "AU$22,100",
+      "url": "https://www.hermes.com/au/en/product/petit-tour-34-bag-H087025CC34/"
+    },
+    "4a59d2da081a4099": {
+      "product_id": "4a59d2da081a4099",
+      "name": "Herbag Zip 31 bag",
+      "color": "",
+      "price": "AU$5,395",
+      "url": "https://www.hermes.com/au/en/product/herbag-zip-31-bag-H078971CKCV/"
+    },
+    "bab153afe9971f55": {
+      "product_id": "bab153afe9971f55",
+      "name": "Plume 28 bag",
+      "color": "",
+      "price": "AU$17,460",
+      "url": "https://www.hermes.com/au/en/product/plume-28-bag-H087095CK37/"
+    },
+    "2ee1b95b72a6e92e": {
+      "product_id": "2ee1b95b72a6e92e",
+      "name": "Hermes In the Loop 18 bag",
+      "color": "",
+      "price": "AU$8,400",
+      "url": "https://www.hermes.com/au/en/product/hermes-in-the-loop-18-bag-H084274CCAA/"
+    },
+    "50accf30ac2d31fb": {
+      "product_id": "50accf30ac2d31fb",
+      "name": "Double Longe bag",
+      "color": "",
+      "price": "AU$10,830",
+      "url": "https://www.hermes.com/au/en/product/double-longe-bag-H087953CKAG/"
     },
     "c267714efa0b533c": {
       "product_id": "c267714efa0b533c",
@@ -266,54 +302,26 @@
       "price": "AU$11,935",
       "url": "https://www.hermes.com/au/en/product/jige-elan-29-touch-clutch-H076258CAAA/"
     },
+    "217d60d61dd7922b": {
+      "product_id": "217d60d61dd7922b",
+      "name": "Hermes In the Loop 18 bag",
+      "color": "",
+      "price": "AU$8,400",
+      "url": "https://www.hermes.com/au/en/product/hermes-in-the-loop-18-bag-H084274CKAC/"
+    },
+    "7893738146582834": {
+      "product_id": "7893738146582834",
+      "name": "Petit Tour 34 bag",
+      "color": "",
+      "price": "AU$19,670",
+      "url": "https://www.hermes.com/au/en/product/petit-tour-34-bag-H087026CK89/"
+    },
     "644ed0227342f2d8": {
       "product_id": "644ed0227342f2d8",
       "name": "Evelyne III 33 bag",
       "color": "",
       "price": "AU$7,405",
       "url": "https://www.hermes.com/au/en/product/evelyne-iii-33-bag-H056275CK89/"
-    },
-    "a87b64a78aa48006": {
-      "product_id": "a87b64a78aa48006",
-      "name": "Petit Tour 34 bag",
-      "color": "",
-      "price": "AU$22,100",
-      "url": "https://www.hermes.com/au/en/product/petit-tour-34-bag-H087025CC34/"
-    },
-    "50accf30ac2d31fb": {
-      "product_id": "50accf30ac2d31fb",
-      "name": "Double Longe bag",
-      "color": "",
-      "price": "AU$10,830",
-      "url": "https://www.hermes.com/au/en/product/double-longe-bag-H087953CKAG/"
-    },
-    "bab153afe9971f55": {
-      "product_id": "bab153afe9971f55",
-      "name": "Plume 28 bag",
-      "color": "",
-      "price": "AU$17,460",
-      "url": "https://www.hermes.com/au/en/product/plume-28-bag-H087095CK37/"
-    },
-    "4a59d2da081a4099": {
-      "product_id": "4a59d2da081a4099",
-      "name": "Herbag Zip 31 bag",
-      "color": "",
-      "price": "AU$5,395",
-      "url": "https://www.hermes.com/au/en/product/herbag-zip-31-bag-H078971CKCV/"
-    },
-    "d9e539cfd985870a": {
-      "product_id": "d9e539cfd985870a",
-      "name": "Hermes In the Loop plush belt bag",
-      "color": "",
-      "price": "AU$12,710",
-      "url": "https://www.hermes.com/au/en/product/hermes-in-the-loop-plush-belt-bag-H084987CKAB/"
-    },
-    "2ee1b95b72a6e92e": {
-      "product_id": "2ee1b95b72a6e92e",
-      "name": "Hermes In the Loop 18 bag",
-      "color": "",
-      "price": "AU$8,400",
-      "url": "https://www.hermes.com/au/en/product/hermes-in-the-loop-18-bag-H084274CCAA/"
     }
   }
 }
