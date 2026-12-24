@@ -1,5 +1,5 @@
 {
-  "last_checked_at": "2026-12-24T09:29:15.511785+00:00",
+  "last_checked_at": "2026-12-24T16:47:55.417845+00:00",
   "seen_ids": [
     "0ecc83d54d57f0a9",
     "156471be2f63fb9e",
@@ -13,7 +13,6 @@
     "f8e8b3ea7535fcf8",
     "0cbc47e98e206cda",
     "f753743d8fc48de4",
-    "02802aa49caec196",
     "a87b64a78aa48006",
     "4a59d2da081a4099",
     "bab153afe9971f55",
@@ -40,7 +39,8 @@
     "091962f2877a1f73",
     "217d60d61dd7922b",
     "7893738146582834",
-    "644ed0227342f2d8"
+    "644ed0227342f2d8",
+    "d9e539cfd985870a"
   ],
   "products": {
     "0ecc83d54d57f0a9": {
@@ -126,13 +126,6 @@
       "color": "",
       "price": "AU$15,695",
       "url": "https://www.hermes.com/au/en/product/mallette-bag-H087970CT37/"
-    },
-    "02802aa49caec196": {
-      "product_id": "02802aa49caec196",
-      "name": "Evelyne III 29 bag",
-      "color": "",
-      "price": "AU$6,745",
-      "url": "https://www.hermes.com/au/en/product/evelyne-iii-29-bag-H056277CK37/"
     },
     "a87b64a78aa48006": {
       "product_id": "a87b64a78aa48006",
@@ -322,6 +315,13 @@
       "color": "",
       "price": "AU$7,405",
       "url": "https://www.hermes.com/au/en/product/evelyne-iii-33-bag-H056275CK89/"
+    },
+    "d9e539cfd985870a": {
+      "product_id": "d9e539cfd985870a",
+      "name": "Hermes In the Loop plush belt bag",
+      "color": "",
+      "price": "AU$12,710",
+      "url": "https://www.hermes.com/au/en/product/hermes-in-the-loop-plush-belt-bag-H084987CKAB/"
     }
   }
 }
