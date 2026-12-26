@@ -1,5 +1,5 @@
 {
-  "last_checked_at": "2026-12-26T07:29:25.901718+00:00",
+  "last_checked_at": "2026-12-26T14:25:11.742005+00:00",
   "seen_ids": [
     "0ecc83d54d57f0a9",
     "156471be2f63fb9e",
@@ -17,11 +17,9 @@
     "4a59d2da081a4099",
     "bab153afe9971f55",
     "2ee1b95b72a6e92e",
-    "50accf30ac2d31fb",
     "c267714efa0b533c",
     "65c21c1a4e0ca569",
     "8da50ef7f942d996",
-    "6b5e8cd2dae3b72c",
     "22ade1175c422fea",
     "89bc19914974f9d0",
     "247fa85d11c4c74b",
@@ -29,18 +27,20 @@
     "00bdb46345363977",
     "adc9970b4ba7dd66",
     "a51b6eb39b130cd6",
-    "001ff34204095146",
-    "e3514e5b4f5f2ced",
     "d4d9ad67cd3790a0",
     "64ebf936699d2e7d",
     "0fb080a967a378a1",
     "728f91fdda29837b",
     "4a178e8cc3a1a50d",
-    "091962f2877a1f73",
     "217d60d61dd7922b",
     "7893738146582834",
     "644ed0227342f2d8",
-    "d9e539cfd985870a"
+    "d9e539cfd985870a",
+    "a137075558a349b5",
+    "e722223a9a2772bc",
+    "08bca75acc985486",
+    "51c5c910e99aaaff",
+    "055c204dedd8f01b"
   ],
   "products": {
     "0ecc83d54d57f0a9": {
@@ -155,13 +155,6 @@
       "price": "AU$8,400",
       "url": "https://www.hermes.com/au/en/product/hermes-in-the-loop-18-bag-H084274CCAA/"
     },
-    "50accf30ac2d31fb": {
-      "product_id": "50accf30ac2d31fb",
-      "name": "Double Longe bag",
-      "color": "",
-      "price": "AU$10,830",
-      "url": "https://www.hermes.com/au/en/product/double-longe-bag-H087953CKAG/"
-    },
     "c267714efa0b533c": {
       "product_id": "c267714efa0b533c",
       "name": "Plume mini bag",
@@ -182,13 +175,6 @@
       "color": "",
       "price": "AU$17,020",
       "url": "https://www.hermes.com/au/en/product/faubourg-express-bag-H086410CK18/"
-    },
-    "6b5e8cd2dae3b72c": {
-      "product_id": "6b5e8cd2dae3b72c",
-      "name": "Jypsiere mini bag",
-      "color": "",
-      "price": "AU$15,140",
-      "url": "https://www.hermes.com/au/en/product/jypsiere-mini-bag-H088004CK18/"
     },
     "22ade1175c422fea": {
       "product_id": "22ade1175c422fea",
@@ -239,20 +225,6 @@
       "price": "AU$17,460",
       "url": "https://www.hermes.com/au/en/product/faubourg-express-bag-H086409CK89/"
     },
-    "001ff34204095146": {
-      "product_id": "001ff34204095146",
-      "name": "Bel-Il bag",
-      "color": "",
-      "price": "AU$8,070",
-      "url": "https://www.hermes.com/au/en/product/bel-il-bag-H088537CKAB/"
-    },
-    "e3514e5b4f5f2ced": {
-      "product_id": "e3514e5b4f5f2ced",
-      "name": "Lassoie Hermès bag",
-      "color": "",
-      "price": "AU$7,185",
-      "url": "https://www.hermes.com/au/en/product/lassoie-hermes-bag-H087076CKAE/"
-    },
     "d4d9ad67cd3790a0": {
       "product_id": "d4d9ad67cd3790a0",
       "name": "Neo Medor clutch",
@@ -288,13 +260,6 @@
       "price": "AU$18,565",
       "url": "https://www.hermes.com/au/en/product/2424-29-bag-H075240CCAE/"
     },
-    "091962f2877a1f73": {
-      "product_id": "091962f2877a1f73",
-      "name": "Jige Elan 29 touch clutch",
-      "color": "",
-      "price": "AU$11,935",
-      "url": "https://www.hermes.com/au/en/product/jige-elan-29-touch-clutch-H076258CAAA/"
-    },
     "217d60d61dd7922b": {
       "product_id": "217d60d61dd7922b",
       "name": "Hermes In the Loop 18 bag",
@@ -322,6 +287,41 @@
       "color": "",
       "price": "AU$12,710",
       "url": "https://www.hermes.com/au/en/product/hermes-in-the-loop-plush-belt-bag-H084987CKAB/"
+    },
+    "a137075558a349b5": {
+      "product_id": "a137075558a349b5",
+      "name": "Evelyne III 29 bag",
+      "color": "",
+      "price": "AU$6,745",
+      "url": "https://www.hermes.com/au/en/product/evelyne-iii-29-bag-H056277CC37/"
+    },
+    "e722223a9a2772bc": {
+      "product_id": "e722223a9a2772bc",
+      "name": "Picotin Lock 18 pocket bag",
+      "color": "",
+      "price": "AU$7,405",
+      "url": "https://www.hermes.com/au/en/product/picotin-lock-18-pocket-bag-H083189CKBM/"
+    },
+    "08bca75acc985486": {
+      "product_id": "08bca75acc985486",
+      "name": "P'tit Arçon bag",
+      "color": "",
+      "price": "AU$8,730",
+      "url": "https://www.hermes.com/au/en/product/p-tit-arcon-bag-H085668CKAY/"
+    },
+    "51c5c910e99aaaff": {
+      "product_id": "51c5c910e99aaaff",
+      "name": "Seau Mousqueton bag",
+      "color": "",
+      "price": "AU$15,495",
+      "url": "https://www.hermes.com/au/en/product/seau-mousqueton-bag-H085751CKAA/"
+    },
+    "055c204dedd8f01b": {
+      "product_id": "055c204dedd8f01b",
+      "name": "Hermes Videpoches bag",
+      "color": "",
+      "price": "AU$5,535",
+      "url": "https://www.hermes.com/au/en/product/hermes-videpoches-bag-H087987CK18/"
     }
   }
 }
