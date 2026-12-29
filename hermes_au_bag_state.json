@@ -1,6 +1,10 @@
 {
-  "last_checked_at": "2026-12-28T22:43:24.225931+00:00",
+  "last_checked_at": "2026-12-29T04:25:55.543839+00:00",
   "seen_ids": [
+    "90479d86ee89da33",
+    "c87a370b5ef99d88",
+    "00bdb46345363977",
+    "adc9970b4ba7dd66",
     "0ecc83d54d57f0a9",
     "156471be2f63fb9e",
     "05ae918f6495bf4f",
@@ -22,10 +26,9 @@
     "8da50ef7f942d996",
     "22ade1175c422fea",
     "89bc19914974f9d0",
+    "d9e539cfd985870a",
     "247fa85d11c4c74b",
     "4328a9cd67a1b5e1",
-    "00bdb46345363977",
-    "adc9970b4ba7dd66",
     "a51b6eb39b130cd6",
     "d4d9ad67cd3790a0",
     "64ebf936699d2e7d",
@@ -35,14 +38,39 @@
     "217d60d61dd7922b",
     "7893738146582834",
     "644ed0227342f2d8",
-    "d9e539cfd985870a",
     "a137075558a349b5",
     "e722223a9a2772bc",
-    "08bca75acc985486",
-    "51c5c910e99aaaff",
-    "055c204dedd8f01b"
+    "08bca75acc985486"
   ],
   "products": {
+    "90479d86ee89da33": {
+      "product_id": "90479d86ee89da33",
+      "name": "Lindy II mini bag",
+      "color": "",
+      "price": "AU$16,690",
+      "url": "https://www.hermes.com/au/en/product/lindy-ii-mini-bag-H085955CKAD/"
+    },
+    "c87a370b5ef99d88": {
+      "product_id": "c87a370b5ef99d88",
+      "name": "Evelyne III 29 bag",
+      "color": "",
+      "price": "AU$6,745",
+      "url": "https://www.hermes.com/au/en/product/evelyne-iii-29-bag-H056277CKP0/"
+    },
+    "00bdb46345363977": {
+      "product_id": "00bdb46345363977",
+      "name": "Roulis mini bag",
+      "color": "",
+      "price": "AU$15,805",
+      "url": "https://www.hermes.com/au/en/product/roulis-mini-bag-H071205CK89/"
+    },
+    "adc9970b4ba7dd66": {
+      "product_id": "adc9970b4ba7dd66",
+      "name": "Evelyne 16 Sellier bag",
+      "color": "",
+      "price": "AU$6,080",
+      "url": "https://www.hermes.com/au/en/product/evelyne-16-sellier-bag-H087080CK89/"
+    },
     "0ecc83d54d57f0a9": {
       "product_id": "0ecc83d54d57f0a9",
       "name": "Double Longe bag",
@@ -190,6 +218,13 @@
       "price": "AU$6,745",
       "url": "https://www.hermes.com/au/en/product/evelyne-iii-29-bag-H056277CK18/"
     },
+    "d9e539cfd985870a": {
+      "product_id": "d9e539cfd985870a",
+      "name": "Hermes In the Loop plush belt bag",
+      "color": "",
+      "price": "AU$12,710",
+      "url": "https://www.hermes.com/au/en/product/hermes-in-the-loop-plush-belt-bag-H084987CKAB/"
+    },
     "247fa85d11c4c74b": {
       "product_id": "247fa85d11c4c74b",
       "name": "Herbag Zip 31 laque bag",
@@ -203,20 +238,6 @@
       "color": "",
       "price": "AU$18,015",
       "url": "https://www.hermes.com/au/en/product/medor-bag-H085055CKAA/"
-    },
-    "00bdb46345363977": {
-      "product_id": "00bdb46345363977",
-      "name": "Roulis mini bag",
-      "color": "",
-      "price": "AU$15,805",
-      "url": "https://www.hermes.com/au/en/product/roulis-mini-bag-H071205CK89/"
-    },
-    "adc9970b4ba7dd66": {
-      "product_id": "adc9970b4ba7dd66",
-      "name": "Evelyne 16 Sellier bag",
-      "color": "",
-      "price": "AU$6,080",
-      "url": "https://www.hermes.com/au/en/product/evelyne-16-sellier-bag-H087080CK89/"
     },
     "a51b6eb39b130cd6": {
       "product_id": "a51b6eb39b130cd6",
@@ -281,13 +302,6 @@
       "price": "AU$7,405",
       "url": "https://www.hermes.com/au/en/product/evelyne-iii-33-bag-H056275CK89/"
     },
-    "d9e539cfd985870a": {
-      "product_id": "d9e539cfd985870a",
-      "name": "Hermes In the Loop plush belt bag",
-      "color": "",
-      "price": "AU$12,710",
-      "url": "https://www.hermes.com/au/en/product/hermes-in-the-loop-plush-belt-bag-H084987CKAB/"
-    },
     "a137075558a349b5": {
       "product_id": "a137075558a349b5",
       "name": "Evelyne III 29 bag",
@@ -308,20 +322,6 @@
       "color": "",
       "price": "AU$8,730",
       "url": "https://www.hermes.com/au/en/product/p-tit-arcon-bag-H085668CKAY/"
-    },
-    "51c5c910e99aaaff": {
-      "product_id": "51c5c910e99aaaff",
-      "name": "Seau Mousqueton bag",
-      "color": "",
-      "price": "AU$15,495",
-      "url": "https://www.hermes.com/au/en/product/seau-mousqueton-bag-H085751CKAA/"
-    },
-    "055c204dedd8f01b": {
-      "product_id": "055c204dedd8f01b",
-      "name": "Hermes Videpoches bag",
-      "color": "",
-      "price": "AU$5,535",
-      "url": "https://www.hermes.com/au/en/product/hermes-videpoches-bag-H087987CK18/"
     }
   }
 }
