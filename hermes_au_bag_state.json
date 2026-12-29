@@ -1,7 +1,6 @@
 {
-  "last_checked_at": "2026-12-29T04:25:55.543839+00:00",
+  "last_checked_at": "2026-12-29T12:57:15.143148+00:00",
   "seen_ids": [
-    "90479d86ee89da33",
     "c87a370b5ef99d88",
     "00bdb46345363977",
     "adc9970b4ba7dd66",
@@ -40,16 +39,10 @@
     "644ed0227342f2d8",
     "a137075558a349b5",
     "e722223a9a2772bc",
-    "08bca75acc985486"
+    "08bca75acc985486",
+    "51c5c910e99aaaff"
   ],
   "products": {
-    "90479d86ee89da33": {
-      "product_id": "90479d86ee89da33",
-      "name": "Lindy II mini bag",
-      "color": "",
-      "price": "AU$16,690",
-      "url": "https://www.hermes.com/au/en/product/lindy-ii-mini-bag-H085955CKAD/"
-    },
     "c87a370b5ef99d88": {
       "product_id": "c87a370b5ef99d88",
       "name": "Evelyne III 29 bag",
@@ -322,6 +315,13 @@
       "color": "",
       "price": "AU$8,730",
       "url": "https://www.hermes.com/au/en/product/p-tit-arcon-bag-H085668CKAY/"
+    },
+    "51c5c910e99aaaff": {
+      "product_id": "51c5c910e99aaaff",
+      "name": "Seau Mousqueton bag",
+      "color": "",
+      "price": "AU$15,495",
+      "url": "https://www.hermes.com/au/en/product/seau-mousqueton-bag-H085751CKAA/"
     }
   }
 }
