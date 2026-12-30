@@ -1,5 +1,5 @@
 {
-  "last_checked_at": "2026-12-30T08:41:15.293382+00:00",
+  "last_checked_at": "2026-12-30T16:35:53.145405+00:00",
   "seen_ids": [
     "0ecc83d54d57f0a9",
     "156471be2f63fb9e",
@@ -11,7 +11,6 @@
     "22ade1175c422fea",
     "c87a370b5ef99d88",
     "00bdb46345363977",
-    "adc9970b4ba7dd66",
     "6a3199f5c35b1f20",
     "ecfe6985376a8add",
     "638a0c5147027a23",
@@ -40,7 +39,8 @@
     "644ed0227342f2d8",
     "e722223a9a2772bc",
     "08bca75acc985486",
-    "51c5c910e99aaaff"
+    "51c5c910e99aaaff",
+    "055c204dedd8f01b"
   ],
   "products": {
     "0ecc83d54d57f0a9": {
@@ -112,13 +112,6 @@
       "color": "",
       "price": "AU$15,805",
       "url": "https://www.hermes.com/au/en/product/roulis-mini-bag-H071205CK89/"
-    },
-    "adc9970b4ba7dd66": {
-      "product_id": "adc9970b4ba7dd66",
-      "name": "Evelyne 16 Sellier bag",
-      "color": "",
-      "price": "AU$6,080",
-      "url": "https://www.hermes.com/au/en/product/evelyne-16-sellier-bag-H087080CK89/"
     },
     "6a3199f5c35b1f20": {
       "product_id": "6a3199f5c35b1f20",
@@ -322,6 +315,13 @@
       "color": "",
       "price": "AU$15,495",
       "url": "https://www.hermes.com/au/en/product/seau-mousqueton-bag-H085751CKAA/"
+    },
+    "055c204dedd8f01b": {
+      "product_id": "055c204dedd8f01b",
+      "name": "Hermes Videpoches bag",
+      "color": "",
+      "price": "AU$5,535",
+      "url": "https://www.hermes.com/au/en/product/hermes-videpoches-bag-H087987CK18/"
     }
   }
 }
