@@ -1,8 +1,7 @@
 {
-  "last_checked_at": "2027-01-02T01:33:08.436611+00:00",
+  "last_checked_at": "2027-01-02T08:27:33.397699+00:00",
   "seen_ids": [
     "0ecc83d54d57f0a9",
-    "156471be2f63fb9e",
     "05ae918f6495bf4f",
     "11fe56139520bc18",
     "c267714efa0b533c",
@@ -40,7 +39,8 @@
     "f93cf982555b28ba",
     "fd6d9e8d9ffc5b0a",
     "001121193c6d117f",
-    "055c204dedd8f01b"
+    "055c204dedd8f01b",
+    "f54f3cd627e36ec3"
   ],
   "products": {
     "0ecc83d54d57f0a9": {
@@ -49,13 +49,6 @@
       "color": "",
       "price": "AU$10,450",
       "url": "https://www.hermes.com/au/en/product/double-longe-bag-H087953CKAF/"
-    },
-    "156471be2f63fb9e": {
-      "product_id": "156471be2f63fb9e",
-      "name": "Halzan mini bag",
-      "color": "",
-      "price": "AU$9,915",
-      "url": "https://www.hermes.com/au/en/product/halzan-mini-bag-H069523CKCC/"
     },
     "05ae918f6495bf4f": {
       "product_id": "05ae918f6495bf4f",
@@ -322,6 +315,13 @@
       "color": "",
       "price": "AU$5,790",
       "url": "https://www.hermes.com/au/en/product/hermes-videpoches-bag-H087987CK18/"
+    },
+    "f54f3cd627e36ec3": {
+      "product_id": "f54f3cd627e36ec3",
+      "name": "Neo Garden Voyage 41 bredies bag",
+      "color": "",
+      "price": "AU$14,740",
+      "url": "https://www.hermes.com/au/en/product/neo-garden-voyage-41-bredies-bag-H087934CKAA/"
     }
   }
 }
